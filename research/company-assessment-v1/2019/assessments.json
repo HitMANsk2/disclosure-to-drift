@@ -1,0 +1,575 @@
+[
+  {
+    "vintage": 2019,
+    "formation": "2019-03-31",
+    "price_session": "2019-03-29",
+    "cik": "0000352915",
+    "issuer": "UNIVERSAL HEALTH SERVICES INC",
+    "sic": "8062",
+    "accession": "0001564590-19-004919",
+    "usable": "2019-02-28T23:59:59.999999-05:00",
+    "fiscal_end": "2018-12-31",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/352915/000156459019004919/0001564590-19-004919-index.htm",
+    "cash": 0.12174824086538401,
+    "average_assets_usd": 11013654000.0,
+    "closing_assets_usd": 11265480000.0,
+    "operating_profitability": 0.1067095443528551,
+    "revenue_growth": 0.034814380397824474,
+    "asset_growth": 0.046799855935255597,
+    "trade_wc_accruals": null,
+    "earnings_cash_gap": 0.04930334655510333,
+    "operating_cfo_usd": 1340893000.0,
+    "cfo_method": "anchor consolidated flow",
+    "capex_tag": null,
+    "expected_cfo_usd": 1340893000.0,
+    "cfo_history_usd": [
+      1333842000.0,
+      1183252000.0,
+      1340893000.0
+    ],
+    "cash_stability": 0.008085276828360168,
+    "liabilities_to_assets": null,
+    "capex_usd": null,
+    "common_income_usd": null,
+    "ppe_fcf_usd": null,
+    "share_candidates": [],
+    "error_calibration_issuers": 208,
+    "bear_cfo_usd": -115017406.82987219,
+    "bull_cfo_usd": 2522677097.9574833,
+    "market_cap_usd": null,
+    "cfo_yield": null,
+    "fcf_yield": null,
+    "earnings_yield": null,
+    "ev_ebit": null,
+    "reasons": {
+      "trade_wc_accruals": "missing: 'InventoryNet'",
+      "liabilities_to_assets": "missing: no consolidated USD face amount for required period",
+      "capex_usd": "incomparable: reported purchases net of other flows; other productive outlays: PaymentsToAcquireProductiveAssets",
+      "common_income_usd": "missing: no consolidated USD face amount for required period",
+      "market_cap_usd": "no dated complete common-class market snapshot",
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot; incomparable: reported purchases net of other flows; other productive outlays: PaymentsToAcquireProductiveAssets",
+      "earnings_yield": "no dated complete common-class market snapshot; missing: no consolidated USD face amount for required period",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "scenario_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers"
+    },
+    "flags": [
+      "incomplete comparable trade working-capital components",
+      "class-level valuation unavailable"
+    ],
+    "ranks": {
+      "cash": {
+        "percentile": 0.7985611510791367,
+        "observed": 139
+      },
+      "operating_profitability": {
+        "percentile": 0.8148148148148148,
+        "observed": 135
+      },
+      "revenue_growth": {
+        "percentile": 0.2920353982300885,
+        "observed": 113
+      },
+      "asset_growth": {
+        "percentile": 0.4863013698630137,
+        "observed": 146
+      },
+      "earnings_cash_gap": {
+        "percentile": 0.5797101449275363,
+        "observed": 69
+      },
+      "trade_wc_accruals": {
+        "percentile": null,
+        "observed": 50
+      },
+      "liabilities_to_assets": {
+        "percentile": null,
+        "observed": 112
+      },
+      "cash_stability": {
+        "percentile": 0.1,
+        "observed": 100
+      },
+      "cfo_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "fcf_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "earnings_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "ev_ebit": {
+        "percentile": null,
+        "observed": 0
+      }
+    },
+    "scenario_peer_count": 0,
+    "scenario_equity_usd": null
+  },
+  {
+    "vintage": 2019,
+    "formation": "2019-03-31",
+    "price_session": "2019-03-29",
+    "cik": "0000894158",
+    "issuer": "SYNTHETIC BIOLOGICS, INC.",
+    "sic": "2834",
+    "accession": "0001144204-19-010592",
+    "usable": "2019-02-28T23:59:59.999999-05:00",
+    "fiscal_end": "2018-12-31",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/894158/000114420419010592/0001144204-19-010592-index.htm",
+    "cash": -0.7055676922762817,
+    "average_assets_usd": 24489500.0,
+    "closing_assets_usd": 30141000.0,
+    "operating_profitability": -0.7174911696849671,
+    "revenue_growth": null,
+    "asset_growth": 0.6000106168383055,
+    "trade_wc_accruals": null,
+    "earnings_cash_gap": -0.15753690357091815,
+    "operating_cfo_usd": -17279000.0,
+    "cfo_method": "anchor consolidated flow",
+    "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "expected_cfo_usd": -17279000.0,
+    "cfo_history_usd": [
+      null,
+      -20204000.0,
+      -17279000.0
+    ],
+    "cash_stability": null,
+    "liabilities_to_assets": 0.12229189476128861,
+    "capex_usd": 7000.0,
+    "common_income_usd": -25291000.0,
+    "ppe_fcf_usd": -17286000.0,
+    "share_candidates": [
+      [
+        "CommonStockSharesOutstanding",
+        "20181231",
+        15482083.0
+      ]
+    ],
+    "error_calibration_issuers": 208,
+    "bear_cfo_usd": -20516301.43584138,
+    "bull_cfo_usd": -14651234.3495692,
+    "market_cap_usd": null,
+    "cfo_yield": null,
+    "fcf_yield": null,
+    "earnings_yield": null,
+    "ev_ebit": null,
+    "reasons": {
+      "revenue_growth": "missing: 'comparable total revenue'",
+      "trade_wc_accruals": "missing: 'AccountsReceivableNetCurrent'",
+      "cash_stability": "unavailable: need three consecutive comparable annual CFO totals and a verified common asset scale",
+      "market_cap_usd": "no dated complete common-class market snapshot",
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot",
+      "earnings_yield": "no dated complete common-class market snapshot",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "scenario_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers"
+    },
+    "flags": [
+      "operating cash outflow",
+      "incomplete comparable trade working-capital components",
+      "class-level valuation unavailable"
+    ],
+    "ranks": {
+      "cash": {
+        "percentile": 0.1079136690647482,
+        "observed": 139
+      },
+      "operating_profitability": {
+        "percentile": 0.1037037037037037,
+        "observed": 135
+      },
+      "revenue_growth": {
+        "percentile": null,
+        "observed": 113
+      },
+      "asset_growth": {
+        "percentile": 0.8561643835616438,
+        "observed": 146
+      },
+      "earnings_cash_gap": {
+        "percentile": 0.043478260869565216,
+        "observed": 69
+      },
+      "trade_wc_accruals": {
+        "percentile": null,
+        "observed": 50
+      },
+      "liabilities_to_assets": {
+        "percentile": 0.08035714285714286,
+        "observed": 112
+      },
+      "cash_stability": {
+        "percentile": null,
+        "observed": 100
+      },
+      "cfo_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "fcf_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "earnings_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "ev_ebit": {
+        "percentile": null,
+        "observed": 0
+      }
+    },
+    "scenario_peer_count": 0,
+    "scenario_equity_usd": null
+  },
+  {
+    "vintage": 2019,
+    "formation": "2019-03-31",
+    "price_session": "2019-03-29",
+    "cik": "0001178711",
+    "issuer": "PARATEK PHARMACEUTICALS, INC.",
+    "sic": "2834",
+    "accession": "0001564590-19-006315",
+    "usable": "2019-03-07T23:59:59.999999-05:00",
+    "fiscal_end": "2018-12-31",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1178711/000156459019006315/0001564590-19-006315-index.htm",
+    "cash": -0.34999245510789195,
+    "average_assets_usd": 231945000.0,
+    "closing_assets_usd": 300192000.0,
+    "operating_profitability": -0.4487486257517946,
+    "revenue_growth": 0.3567691819911223,
+    "asset_growth": 0.8338159293332845,
+    "trade_wc_accruals": null,
+    "earnings_cash_gap": null,
+    "operating_cfo_usd": -81179000.0,
+    "cfo_method": "anchor consolidated flow",
+    "capex_tag": "PaymentsToAcquireProductiveAssets",
+    "expected_cfo_usd": -81179000.0,
+    "cfo_history_usd": [
+      null,
+      -78574000.0,
+      -81179000.0
+    ],
+    "cash_stability": null,
+    "liabilities_to_assets": 0.8415081014817184,
+    "capex_usd": 60000.0,
+    "common_income_usd": null,
+    "ppe_fcf_usd": -81239000.0,
+    "share_candidates": [
+      [
+        "CommonStockSharesOutstanding",
+        "20181231",
+        32259363.0
+      ]
+    ],
+    "error_calibration_issuers": 208,
+    "bear_cfo_usd": -111840135.6514518,
+    "bull_cfo_usd": -56290900.86407758,
+    "market_cap_usd": null,
+    "cfo_yield": null,
+    "fcf_yield": null,
+    "earnings_yield": null,
+    "ev_ebit": null,
+    "reasons": {
+      "trade_wc_accruals": "missing: 'InventoryNet'",
+      "earnings_cash_gap": "incomparable: unit, reporting scope or bridge mismatch",
+      "cash_stability": "unavailable: need three consecutive comparable annual CFO totals and a verified common asset scale",
+      "common_income_usd": "missing: no consolidated USD face amount for required period",
+      "market_cap_usd": "no dated complete common-class market snapshot",
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot",
+      "earnings_yield": "no dated complete common-class market snapshot; missing: no consolidated USD face amount for required period",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "scenario_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers"
+    },
+    "flags": [
+      "operating cash outflow",
+      "consolidated earnings/CFO comparison unresolved",
+      "incomplete comparable trade working-capital components",
+      "class-level valuation unavailable"
+    ],
+    "ranks": {
+      "cash": {
+        "percentile": 0.18705035971223022,
+        "observed": 139
+      },
+      "operating_profitability": {
+        "percentile": 0.18518518518518517,
+        "observed": 135
+      },
+      "revenue_growth": {
+        "percentile": 0.7522123893805309,
+        "observed": 113
+      },
+      "asset_growth": {
+        "percentile": 0.8767123287671232,
+        "observed": 146
+      },
+      "earnings_cash_gap": {
+        "percentile": null,
+        "observed": 69
+      },
+      "trade_wc_accruals": {
+        "percentile": null,
+        "observed": 50
+      },
+      "liabilities_to_assets": {
+        "percentile": 0.9464285714285714,
+        "observed": 112
+      },
+      "cash_stability": {
+        "percentile": null,
+        "observed": 100
+      },
+      "cfo_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "fcf_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "earnings_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "ev_ebit": {
+        "percentile": null,
+        "observed": 0
+      }
+    },
+    "scenario_peer_count": 0,
+    "scenario_equity_usd": null
+  },
+  {
+    "vintage": 2019,
+    "formation": "2019-03-31",
+    "price_session": "2019-03-29",
+    "cik": "0000054381",
+    "issuer": "KAMAN CORP",
+    "sic": "5080",
+    "accession": "0000054381-19-000009",
+    "usable": "2019-02-26T23:59:59.999999-05:00",
+    "fiscal_end": "2018-12-31",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/54381/000005438119000009/0000054381-19-000009-index.htm",
+    "cash": 0.11137248715174233,
+    "average_assets_usd": 1457882500.0,
+    "closing_assets_usd": 1460313000.0,
+    "operating_profitability": 0.05697578508556073,
+    "revenue_growth": 0.0384936339538704,
+    "asset_growth": 0.0033398559347885826,
+    "trade_wc_accruals": -0.07951120889372086,
+    "earnings_cash_gap": null,
+    "operating_cfo_usd": 162368000.0,
+    "cfo_method": "anchor consolidated flow",
+    "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "expected_cfo_usd": 162368000.0,
+    "cfo_history_usd": [
+      107707000.0,
+      79885000.0,
+      162368000.0
+    ],
+    "cash_stability": 0.028783490940936164,
+    "liabilities_to_assets": null,
+    "capex_usd": 29871000.0,
+    "common_income_usd": null,
+    "ppe_fcf_usd": 132497000.0,
+    "share_candidates": [],
+    "error_calibration_issuers": 208,
+    "bear_cfo_usd": -30351537.374712452,
+    "bull_cfo_usd": 318801310.43362176,
+    "market_cap_usd": null,
+    "cfo_yield": null,
+    "fcf_yield": null,
+    "earnings_yield": null,
+    "ev_ebit": null,
+    "reasons": {
+      "earnings_cash_gap": "incomparable: unit, reporting scope or bridge mismatch",
+      "liabilities_to_assets": "missing: no consolidated USD face amount for required period",
+      "common_income_usd": "missing: no consolidated USD face amount for required period",
+      "market_cap_usd": "no dated complete common-class market snapshot",
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot",
+      "earnings_yield": "no dated complete common-class market snapshot; missing: no consolidated USD face amount for required period",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "scenario_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers"
+    },
+    "flags": [
+      "consolidated earnings/CFO comparison unresolved",
+      "class-level valuation unavailable"
+    ],
+    "ranks": {
+      "cash": {
+        "percentile": 0.7410071942446043,
+        "observed": 139
+      },
+      "operating_profitability": {
+        "percentile": 0.5925925925925926,
+        "observed": 135
+      },
+      "revenue_growth": {
+        "percentile": 0.336283185840708,
+        "observed": 113
+      },
+      "asset_growth": {
+        "percentile": 0.3698630136986301,
+        "observed": 146
+      },
+      "earnings_cash_gap": {
+        "percentile": null,
+        "observed": 69
+      },
+      "trade_wc_accruals": {
+        "percentile": 0.04,
+        "observed": 50
+      },
+      "liabilities_to_assets": {
+        "percentile": null,
+        "observed": 112
+      },
+      "cash_stability": {
+        "percentile": 0.45,
+        "observed": 100
+      },
+      "cfo_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "fcf_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "earnings_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "ev_ebit": {
+        "percentile": null,
+        "observed": 0
+      }
+    },
+    "scenario_peer_count": 0,
+    "scenario_equity_usd": null
+  },
+  {
+    "vintage": 2019,
+    "formation": "2019-03-31",
+    "price_session": "2019-03-29",
+    "cik": "0001463972",
+    "issuer": "VUZIX CORP",
+    "sic": "3663",
+    "accession": "0001144204-19-014093",
+    "usable": "2019-03-18T23:59:59.999999-04:00",
+    "fiscal_end": "2018-12-31",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1463972/000114420419014093/0001144204-19-014093-index.htm",
+    "cash": -0.7275683161974895,
+    "average_assets_usd": 30983446.5,
+    "closing_assets_usd": 35133640.0,
+    "operating_profitability": -0.7055636628417048,
+    "revenue_growth": 0.46167010337947545,
+    "asset_growth": 0.30933211862162224,
+    "trade_wc_accruals": 0.1383146319761425,
+    "earnings_cash_gap": null,
+    "operating_cfo_usd": -22542574.0,
+    "cfo_method": "anchor consolidated flow",
+    "capex_tag": null,
+    "expected_cfo_usd": -22542574.0,
+    "cfo_history_usd": [
+      -14396964.0,
+      -16465706.0,
+      -22542574.0
+    ],
+    "cash_stability": 0.1366526278197542,
+    "liabilities_to_assets": 0.13311074514340102,
+    "capex_usd": null,
+    "common_income_usd": -23695881.0,
+    "ppe_fcf_usd": null,
+    "share_candidates": [
+      [
+        "CommonStockSharesOutstanding",
+        "20181231",
+        27591670.0
+      ]
+    ],
+    "error_calibration_issuers": 208,
+    "bear_cfo_usd": -26638319.353795078,
+    "bull_cfo_usd": -19217996.673200335,
+    "market_cap_usd": null,
+    "cfo_yield": null,
+    "fcf_yield": null,
+    "earnings_yield": null,
+    "ev_ebit": null,
+    "reasons": {
+      "earnings_cash_gap": "incomparable: unit, reporting scope or bridge mismatch",
+      "capex_usd": "incomparable: other productive outlays: PaymentsToAcquireIntangibleAssets, PaymentsToAcquireOtherProductiveAssets, PaymentsToDevelopSoftware",
+      "market_cap_usd": "no dated complete common-class market snapshot",
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot; incomparable: other productive outlays: PaymentsToAcquireIntangibleAssets, PaymentsToAcquireOtherProductiveAssets, PaymentsToDevelopSoftware",
+      "earnings_yield": "no dated complete common-class market snapshot",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "scenario_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers"
+    },
+    "flags": [
+      "operating cash outflow",
+      "consolidated earnings/CFO comparison unresolved",
+      "class-level valuation unavailable"
+    ],
+    "ranks": {
+      "cash": {
+        "percentile": 0.10071942446043165,
+        "observed": 139
+      },
+      "operating_profitability": {
+        "percentile": 0.1111111111111111,
+        "observed": 135
+      },
+      "revenue_growth": {
+        "percentile": 0.8407079646017699,
+        "observed": 113
+      },
+      "asset_growth": {
+        "percentile": 0.7534246575342466,
+        "observed": 146
+      },
+      "earnings_cash_gap": {
+        "percentile": null,
+        "observed": 69
+      },
+      "trade_wc_accruals": {
+        "percentile": 0.96,
+        "observed": 50
+      },
+      "liabilities_to_assets": {
+        "percentile": 0.09821428571428571,
+        "observed": 112
+      },
+      "cash_stability": {
+        "percentile": 0.89,
+        "observed": 100
+      },
+      "cfo_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "fcf_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "earnings_yield": {
+        "percentile": null,
+        "observed": 0
+      },
+      "ev_ebit": {
+        "percentile": null,
+        "observed": 0
+      }
+    },
+    "scenario_peer_count": 0,
+    "scenario_equity_usd": null
+  }
+]

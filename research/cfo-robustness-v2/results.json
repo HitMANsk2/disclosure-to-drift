@@ -1,0 +1,3852 @@
+{
+  "v1_predictions_sha256": "fb606c5b38d9e78054bd6d537de70d7de09fc7250c7e4e6d370e862e38eceb69",
+  "v2_predictions_sha256": "b63972d033562e8fef6a9d769005dfec064b19efd0afcdda03fb8f73ccae0e45",
+  "cases": [
+    {
+      "cik": "0001100734",
+      "name": "MERILUS, INC.",
+      "vintage": 2015,
+      "filings": [
+        {
+          "adsh": "0001548123-15-000054",
+          "period": "20141231",
+          "filed": "20150320",
+          "form": "10-K",
+          "name": "MERILUS, INC."
+        },
+        {
+          "adsh": "0001548123-15-000161",
+          "period": "20150331",
+          "filed": "20150513",
+          "form": "10-Q",
+          "name": "MERILUS, INC."
+        },
+        {
+          "adsh": "0001548123-15-000337",
+          "period": "20150630",
+          "filed": "20150814",
+          "form": "10-Q",
+          "name": "ZENDEX HOLDINGS, INC."
+        },
+        {
+          "adsh": "0001548123-15-000400",
+          "period": "20150930",
+          "filed": "20151116",
+          "form": "10-Q",
+          "name": "ZENDEX HOLDINGS, INC."
+        },
+        {
+          "adsh": "0001548123-16-000494",
+          "period": "20151231",
+          "filed": "20160325",
+          "form": "10-K",
+          "name": "ZENDEX HOLDINGS, INC."
+        },
+        {
+          "adsh": "0001548123-16-000600",
+          "period": "20160331",
+          "filed": "20160516",
+          "form": "10-Q",
+          "name": "ZENDEX HOLDINGS, INC."
+        }
+      ],
+      "grid_opening_assets": 1117.0,
+      "grid_closing_assets": 1023.0,
+      "grid_prior_cfo": -6967.0,
+      "grid_ytd_cfo": [
+        2612.0,
+        61424.0,
+        57342.0,
+        -3077.0,
+        -309.0
+      ],
+      "anchor_and_first_q1_unit_multiplier": 1,
+      "v1_average_assets": 1070.0,
+      "v1_forward_cfo": -5998.0,
+      "quarter_cfo_usd": [
+        58812.0,
+        -4082.0,
+        -60419.0,
+        -309.0
+      ],
+      "forward_cfo_usd": -5998.0,
+      "average_assets_usd": 1070.0,
+      "prior_cfo_usd": -6967.0,
+      "target": -5.605607476635514
+    },
+    {
+      "cik": "0001314196",
+      "name": "OLB GROUP, INC.",
+      "vintage": 2015,
+      "filings": [
+        {
+          "adsh": "0001213900-15-001997",
+          "period": "20141231",
+          "filed": "20150323",
+          "form": "10-K",
+          "name": "OLB GROUP, INC."
+        },
+        {
+          "adsh": "0001213900-15-003709",
+          "period": "20150331",
+          "filed": "20150514",
+          "form": "10-Q",
+          "name": "OLB GROUP, INC."
+        },
+        {
+          "adsh": "0001213900-15-005722",
+          "period": "20150630",
+          "filed": "20150805",
+          "form": "10-Q",
+          "name": "OLB GROUP, INC."
+        },
+        {
+          "adsh": "0001213900-15-008412",
+          "period": "20150930",
+          "filed": "20151112",
+          "form": "10-Q",
+          "name": "OLB GROUP, INC."
+        },
+        {
+          "adsh": "0001213900-16-012172",
+          "period": "20151231",
+          "filed": "20160401",
+          "form": "10-K",
+          "name": "OLB GROUP, INC."
+        },
+        {
+          "adsh": "0001213900-16-013410",
+          "period": "20160331",
+          "filed": "20160516",
+          "form": "10-Q",
+          "name": "OLB GROUP, INC."
+        }
+      ],
+      "grid_opening_assets": 7784.0,
+      "grid_closing_assets": 4965.0,
+      "grid_prior_cfo": -136132.0,
+      "grid_ytd_cfo": [
+        -49533.0,
+        -99355.0,
+        -151559.0,
+        -199812.0,
+        -5886.0
+      ],
+      "anchor_and_first_q1_unit_multiplier": 1,
+      "v1_average_assets": 6374.5,
+      "v1_forward_cfo": -156165.0,
+      "quarter_cfo_usd": [
+        -49822.0,
+        -52204.0,
+        -48253.0,
+        -5886.0
+      ],
+      "forward_cfo_usd": -156165.0,
+      "average_assets_usd": 6374.5,
+      "prior_cfo_usd": -136132.0,
+      "target": -24.49839203074751
+    },
+    {
+      "cik": "0001512074",
+      "name": "RMG NETWORKS HOLDING CORP",
+      "vintage": 2016,
+      "filings": [
+        {
+          "adsh": "0001398432-16-000497",
+          "period": "20151231",
+          "filed": "20160310",
+          "form": "10-K",
+          "name": "RMG NETWORKS HOLDING CORP"
+        },
+        {
+          "adsh": "0001398432-16-000652",
+          "period": "20160331",
+          "filed": "20160512",
+          "form": "10-Q",
+          "name": "RMG NETWORKS HOLDING CORP"
+        },
+        {
+          "adsh": "0001398432-16-000709",
+          "period": "20160630",
+          "filed": "20160812",
+          "form": "10-Q",
+          "name": "RMG NETWORKS HOLDING CORP"
+        },
+        {
+          "adsh": "0001398432-16-000759",
+          "period": "20160930",
+          "filed": "20161103",
+          "form": "10-Q",
+          "name": "RMG NETWORKS HOLDING CORP"
+        },
+        {
+          "adsh": "0001558370-17-001298",
+          "period": "20161231",
+          "filed": "20170302",
+          "form": "10-K",
+          "name": "RMG NETWORKS HOLDING CORP"
+        },
+        {
+          "adsh": "0001558370-17-003531",
+          "period": "20170331",
+          "filed": "20170504",
+          "form": "10-Q",
+          "name": "RMG NETWORKS HOLDING CORP"
+        }
+      ],
+      "grid_opening_assets": 39790.0,
+      "grid_closing_assets": 29718.0,
+      "grid_prior_cfo": -11443.0,
+      "grid_ytd_cfo": [
+        -580.0,
+        -610000.0,
+        -1778000.0,
+        -2422000.0,
+        -1817000.0
+      ],
+      "anchor_and_first_q1_unit_multiplier": 1000,
+      "v1_average_assets": 34754.0,
+      "v1_forward_cfo": -4238420.0,
+      "quarter_cfo_usd": [
+        -30000.0,
+        -1168000.0,
+        -644000.0,
+        -1817000.0
+      ],
+      "forward_cfo_usd": -3659000.0,
+      "average_assets_usd": 34754000.0,
+      "prior_cfo_usd": -11443000.0,
+      "target": -0.10528284514012776
+    }
+  ],
+  "training": {
+    "2014": {
+      "train_n": 0,
+      "eligible_anchors": 78,
+      "latest_matured": null,
+      "fits": {},
+      "influence": {}
+    },
+    "2015": {
+      "train_n": 0,
+      "eligible_anchors": 60,
+      "latest_matured": null,
+      "fits": {},
+      "influence": {}
+    },
+    "2016": {
+      "train_n": 49,
+      "eligible_anchors": 61,
+      "latest_matured": "2015-08-11 03:59:59.999999+00:00",
+      "fits": {
+        "full": {
+          "target_limits": [
+            -2.0289560390459265,
+            0.2775697704891615
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.09776240851486889,
+          "transform": {
+            "clip_low": {
+              "asset_growth": -0.5253379290138941,
+              "revenue_growth": -0.1839035311324603,
+              "cash": -0.9681951765221115
+            },
+            "clip_high": {
+              "asset_growth": 10.713056013564799,
+              "revenue_growth": 4.867129031002634,
+              "cash": 0.46976349544233675
+            },
+            "mean": {
+              "asset_growth": 0.3329831702154595,
+              "revenue_growth": 0.29876344601910265,
+              "cash": 0.013325298304378824
+            },
+            "sd": {
+              "asset_growth": 1.546615200660027,
+              "revenue_growth": 0.7939912896670364,
+              "cash": 0.2819566473416332
+            },
+            "industry_groups": [],
+            "columns": [
+              "asset_growth",
+              "revenue_growth",
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              -0.03957435977368173,
+              0.1126471499868949,
+              0.45790283671565885,
+              -0.048177501931743416
+            ],
+            "winsor": [
+              -0.02251493350971962,
+              0.06864909513987731,
+              0.37130954395548227,
+              -0.031764084152141055
+            ],
+            "lad": [
+              -0.0030468759692972944,
+              0.051859892399917076,
+              0.33890286968197386,
+              0.010342814385063128
+            ],
+            "huber": [
+              -0.007678861360885671,
+              0.05263501147986792,
+              0.3406688926956091,
+              0.0065715389552348305
+            ]
+          }
+        },
+        "_cash": {
+          "target_limits": [
+            -2.0289560390459265,
+            0.2775697704891615
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.08256348113433301,
+          "transform": {
+            "clip_low": {
+              "cash": -0.9681951765221115
+            },
+            "clip_high": {
+              "cash": 0.46976349544233675
+            },
+            "mean": {
+              "cash": 0.013325298304378824
+            },
+            "sd": {
+              "cash": 0.2819566473416332
+            },
+            "industry_groups": [],
+            "columns": [
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              0.3890184470341743,
+              -0.04817750193174344
+            ],
+            "winsor": [
+              0.3292412325363144,
+              -0.03176408415214104
+            ],
+            "lad": [
+              0.2560320233357033,
+              0.03340794696893716
+            ],
+            "huber": [
+              0.27138404489213264,
+              0.01952033575984397
+            ]
+          }
+        }
+      },
+      "influence": {
+        "target": {
+          "case_share_squared_targets": 0.0,
+          "coefficients": {
+            "asset_growth": -0.03957435977368173,
+            "revenue_growth": 0.1126471499868949,
+            "cash": 0.45790283671565885,
+            "intercept": -0.048177501931743416
+          },
+          "full": {
+            "mae": 3.2113616112798895,
+            "rmse": 19.42801553481131
+          },
+          "cases": {},
+          "deletions": {}
+        },
+        "target_as_filed": {
+          "case_share_squared_targets": 0.0,
+          "coefficients": {
+            "asset_growth": -0.03957435977368173,
+            "revenue_growth": 0.1126471499868949,
+            "cash": 0.45790283671565885,
+            "intercept": -0.048177501931743416
+          },
+          "full": {
+            "mae": 3.2113616112798895,
+            "rmse": 19.42801553481131
+          },
+          "cases": {},
+          "deletions": {}
+        }
+      }
+    },
+    "2017": {
+      "train_n": 88,
+      "eligible_anchors": 50,
+      "latest_matured": "2016-05-27 03:59:59.999999+00:00",
+      "fits": {
+        "full": {
+          "target_limits": [
+            -8.061669468670074,
+            0.26410986996401065
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.09638383766749649,
+          "transform": {
+            "clip_low": {
+              "asset_growth": -0.5771639778252495,
+              "revenue_growth": -0.32746976314273174,
+              "cash": -8.440999851921683
+            },
+            "clip_high": {
+              "asset_growth": 4.639621399188279,
+              "revenue_growth": 5.5477509799972555,
+              "cash": 0.3049103428285422
+            },
+            "mean": {
+              "asset_growth": 0.19240304393694788,
+              "revenue_growth": 0.31267438696151434,
+              "cash": -0.2178992667021424
+            },
+            "sd": {
+              "asset_growth": 0.6545599841950992,
+              "revenue_growth": 0.8854779923477462,
+              "cash": 1.255615645228982
+            },
+            "industry_groups": [],
+            "columns": [
+              "asset_growth",
+              "revenue_growth",
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              0.10384919416916834,
+              0.20834492610953434,
+              2.422488465918042,
+              -0.41091739736091876
+            ],
+            "winsor": [
+              0.03743575147950287,
+              0.01531982360312142,
+              1.168205190082353,
+              -0.22463418496787768
+            ],
+            "lad": [
+              -0.003045417485165372,
+              0.04947896572408526,
+              1.3824627889783707,
+              -0.23937819566675575
+            ],
+            "huber": [
+              -0.003269379454607536,
+              0.04443211734449441,
+              1.3793263607418316,
+              -0.24405576455121092
+            ]
+          }
+        },
+        "_cash": {
+          "target_limits": [
+            -8.061669468670074,
+            0.26410986996401065
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.11081484176226519,
+          "transform": {
+            "clip_low": {
+              "cash": -8.440999851921683
+            },
+            "clip_high": {
+              "cash": 0.3049103428285422
+            },
+            "mean": {
+              "cash": -0.2178992667021424
+            },
+            "sd": {
+              "cash": 1.255615645228982
+            },
+            "industry_groups": [],
+            "columns": [
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              2.390090730990417,
+              -0.41091739736091903
+            ],
+            "winsor": [
+              1.166672203848793,
+              -0.22463418496787782
+            ],
+            "lad": [
+              1.3901243662667198,
+              -0.24840894880291092
+            ],
+            "huber": [
+              1.3680628078015364,
+              -0.2470704283088432
+            ]
+          }
+        }
+      },
+      "influence": {
+        "target": {
+          "case_share_squared_targets": 0.9468182422248256,
+          "coefficients": {
+            "asset_growth": 0.10384919416916834,
+            "revenue_growth": 0.20834492610953434,
+            "cash": 2.422488465918042,
+            "intercept": -0.41091739736091876
+          },
+          "full": {
+            "mae": 0.14317815589692826,
+            "rmse": 0.24285060092191008
+          },
+          "cases": {
+            "0001100734": {
+              "residual": 6.746262060168618,
+              "leverage": 0.2998518496539738,
+              "cooks_distance": 4.067580948409904
+            },
+            "0001314196": {
+              "residual": -8.135014036443547,
+              "leverage": 0.5144468519775811,
+              "cooks_distance": 21.09922619683101
+            }
+          },
+          "deletions": {
+            "0001100734": {
+              "mae": 0.23499549899892583,
+              "rmse": 0.3831301437483888,
+              "coefficients": {
+                "asset_growth": 0.1846097700203764,
+                "revenue_growth": 0.1825058992738168,
+                "cash": 2.3946405126671904,
+                "intercept": -0.35120831598994673
+              },
+              "mean_abs_forecast_shift": 0.10036273107520469,
+              "max_abs_forecast_shift": 0.669704269572905
+            },
+            "0001314196": {
+              "mae": 0.084861625164992,
+              "rmse": 0.15206287221855322,
+              "coefficients": {
+                "asset_growth": 0.052835011345082256,
+                "revenue_growth": 0.016347023576780462,
+                "cash": 0.8187226030636463,
+                "intercept": -0.13404987283923397
+              },
+              "mean_abs_forecast_shift": 0.1195041289225105,
+              "max_abs_forecast_shift": 0.4485817774051293
+            },
+            "joint": {
+              "mae": 0.08936022173880993,
+              "rmse": 0.15920301639103016,
+              "coefficients": {
+                "asset_growth": 0.06159277304165952,
+                "revenue_growth": 0.048224646948372,
+                "cash": 0.5636276744635458,
+                "intercept": -0.07042711000439358
+              },
+              "mean_abs_forecast_shift": 0.11562437854914036,
+              "max_abs_forecast_shift": 0.38618363811556733
+            }
+          }
+        },
+        "target_as_filed": {
+          "case_share_squared_targets": 0.9468182422248256,
+          "coefficients": {
+            "asset_growth": 0.10384919416916834,
+            "revenue_growth": 0.20834492610953434,
+            "cash": 2.422488465918042,
+            "intercept": -0.41091739736091876
+          },
+          "full": {
+            "mae": 0.14317815589692826,
+            "rmse": 0.24285060092191008
+          },
+          "cases": {
+            "0001100734": {
+              "residual": 6.746262060168618,
+              "leverage": 0.2998518496539738,
+              "cooks_distance": 4.067580948409904
+            },
+            "0001314196": {
+              "residual": -8.135014036443547,
+              "leverage": 0.5144468519775811,
+              "cooks_distance": 21.09922619683101
+            }
+          },
+          "deletions": {
+            "0001100734": {
+              "mae": 0.23499549899892583,
+              "rmse": 0.3831301437483888,
+              "coefficients": {
+                "asset_growth": 0.1846097700203764,
+                "revenue_growth": 0.1825058992738168,
+                "cash": 2.3946405126671904,
+                "intercept": -0.35120831598994673
+              },
+              "mean_abs_forecast_shift": 0.10036273107520469,
+              "max_abs_forecast_shift": 0.669704269572905
+            },
+            "0001314196": {
+              "mae": 0.084861625164992,
+              "rmse": 0.15206287221855322,
+              "coefficients": {
+                "asset_growth": 0.052835011345082256,
+                "revenue_growth": 0.016347023576780462,
+                "cash": 0.8187226030636463,
+                "intercept": -0.13404987283923397
+              },
+              "mean_abs_forecast_shift": 0.1195041289225105,
+              "max_abs_forecast_shift": 0.4485817774051293
+            },
+            "joint": {
+              "mae": 0.08936022173880993,
+              "rmse": 0.15920301639103016,
+              "coefficients": {
+                "asset_growth": 0.06159277304165952,
+                "revenue_growth": 0.048224646948372,
+                "cash": 0.5636276744635458,
+                "intercept": -0.07042711000439358
+              },
+              "mean_abs_forecast_shift": 0.11562437854914036,
+              "max_abs_forecast_shift": 0.38618363811556733
+            }
+          }
+        }
+      }
+    },
+    "2018": {
+      "train_n": 127,
+      "eligible_anchors": 83,
+      "latest_matured": "2017-05-17 03:59:59.999999+00:00",
+      "fits": {
+        "full": {
+          "target_limits": [
+            -5.359650709180869,
+            0.2932611130419625
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.1000875656268933,
+          "transform": {
+            "clip_low": {
+              "asset_growth": -0.6422649226266552,
+              "revenue_growth": -0.5481876537427417,
+              "cash": -5.910892006597032
+            },
+            "clip_high": {
+              "asset_growth": 2.428006071860688,
+              "revenue_growth": 4.68046733492017,
+              "cash": 0.26092863942728084
+            },
+            "mean": {
+              "asset_growth": 0.12471078876088135,
+              "revenue_growth": 0.2151901249420899,
+              "cash": -0.11668704146588726
+            },
+            "sd": {
+              "asset_growth": 0.44265473556342816,
+              "revenue_growth": 0.6853903183653758,
+              "cash": 0.8847427168925552
+            },
+            "industry_groups": [],
+            "columns": [
+              "asset_growth",
+              "revenue_growth",
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              0.15771656827750788,
+              0.15802035849969492,
+              1.8558591044684722,
+              -0.27585274762646994
+            ],
+            "winsor": [
+              0.030367164267841057,
+              0.008752021339315243,
+              0.8245509900901864,
+              -0.12343142790449736
+            ],
+            "lad": [
+              0.0006438501605166007,
+              0.031039900938738478,
+              0.9731323590471953,
+              -0.1306257022141816
+            ],
+            "huber": [
+              -0.005900451564291168,
+              0.03702138890067638,
+              0.9629158312492881,
+              -0.13226284031218424
+            ]
+          }
+        },
+        "_cash": {
+          "target_limits": [
+            -5.359650709180869,
+            0.2932611130419625
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.10189142557130199,
+          "transform": {
+            "clip_low": {
+              "cash": -5.910892006597032
+            },
+            "clip_high": {
+              "cash": 0.26092863942728084
+            },
+            "mean": {
+              "cash": -0.11668704146588726
+            },
+            "sd": {
+              "cash": 0.8847427168925552
+            },
+            "industry_groups": [],
+            "columns": [
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              1.8222446390917055,
+              -0.2758527476264702
+            ],
+            "winsor": [
+              0.8225596313822969,
+              -0.1234314279044975
+            ],
+            "lad": [
+              0.9796420646408398,
+              -0.13579713402883703
+            ],
+            "huber": [
+              0.9588835594445312,
+              -0.13475082454004927
+            ]
+          }
+        }
+      },
+      "influence": {
+        "target": {
+          "case_share_squared_targets": 0.9975408318496023,
+          "coefficients": {
+            "asset_growth": 0.9509821673061437,
+            "revenue_growth": 0.2474409197669857,
+            "cash": 2.1096172775902673,
+            "intercept": -1.2352984172803114
+          },
+          "full": {
+            "mae": 2.3105553859459302,
+            "rmse": 6.899650446802411
+          },
+          "cases": {
+            "0001100734": {
+              "residual": 9.483597769363296,
+              "leverage": 0.34957897287729633,
+              "cooks_distance": 0.15574547707985856
+            },
+            "0001314196": {
+              "residual": -8.43721631560119,
+              "leverage": 0.36258410541736713,
+              "cooks_distance": 0.13312952654573673
+            },
+            "0001512074": {
+              "residual": -119.32919125040715,
+              "leverage": 0.014144263955305582,
+              "cooks_distance": 0.4342702183174625
+            }
+          },
+          "deletions": {
+            "0001100734": {
+              "mae": 2.421431064547947,
+              "rmse": 6.908933378574478,
+              "coefficients": {
+                "asset_growth": 1.1194675498456814,
+                "revenue_growth": 0.23649467653628392,
+                "cash": 2.2605445794359382,
+                "intercept": -1.2006134247457463
+              },
+              "mean_abs_forecast_shift": 0.3775011993904063,
+              "max_abs_forecast_shift": 3.8399807219070095
+            },
+            "0001314196": {
+              "mae": 2.335755825012978,
+              "rmse": 7.536050488736126,
+              "coefficients": {
+                "asset_growth": 0.911495276167025,
+                "revenue_growth": 0.19417153471187432,
+                "cash": 1.3079688171182695,
+                "intercept": -1.050670690189302
+              },
+              "mean_abs_forecast_shift": 0.15784150929643798,
+              "max_abs_forecast_shift": 5.2366302877991835
+            },
+            "0001512074": {
+              "mae": 1.2628049401866712,
+              "rmse": 7.129968782120256,
+              "coefficients": {
+                "asset_growth": 0.16290913043528663,
+                "revenue_growth": 0.15901162533549001,
+                "cash": 1.8654714847334095,
+                "intercept": -0.2772064770112824
+              },
+              "mean_abs_forecast_shift": 1.2405724243674923,
+              "max_abs_forecast_shift": 3.4634560716024403
+            },
+            "joint": {
+              "mae": 1.2471438968674649,
+              "rmse": 8.271106016808362,
+              "coefficients": {
+                "asset_growth": 0.056440575198655835,
+                "revenue_growth": 0.060879849213975525,
+                "cash": 0.49808899214924307,
+                "intercept": -0.03890335964547213
+              },
+              "mean_abs_forecast_shift": 1.5151162975130779,
+              "max_abs_forecast_shift": 12.342895184581215
+            }
+          }
+        },
+        "target_as_filed": {
+          "case_share_squared_targets": 0.9429369767474968,
+          "coefficients": {
+            "asset_growth": 0.15771656827750788,
+            "revenue_growth": 0.15802035849969492,
+            "cash": 1.8558591044684722,
+            "intercept": -0.27585274762646994
+          },
+          "full": {
+            "mae": 1.2606252065016375,
+            "rmse": 7.135270079088355
+          },
+          "cases": {
+            "0001100734": {
+              "residual": 6.6364221859743715,
+              "leverage": 0.34957897287729633,
+              "cooks_distance": 4.858538648484619
+            },
+            "0001314196": {
+              "residual": -11.918003888209984,
+              "leverage": 0.36258410541736713,
+              "cooks_distance": 16.92199344353177
+            },
+            "0001512074": {
+              "residual": 0.7969358897311335,
+              "leverage": 0.014144263955305582,
+              "cooks_distance": 0.001233905445114358
+            }
+          },
+          "deletions": {
+            "0001100734": {
+              "mae": 1.455200023224709,
+              "rmse": 7.280333538173179,
+              "coefficients": {
+                "asset_growth": 0.28115674602552176,
+                "revenue_growth": 0.12433467762641177,
+                "cash": 1.7016214370923672,
+                "intercept": -0.23355310692004913
+              },
+              "mean_abs_forecast_shift": 0.21311654649115352,
+              "max_abs_forecast_shift": 2.2115862172876843
+            },
+            "0001314196": {
+              "mae": 1.2049731472894125,
+              "rmse": 8.029790544899758,
+              "coefficients": {
+                "asset_growth": 0.060162097953549966,
+                "revenue_growth": 0.014848264117389926,
+                "cash": 0.6940050829492123,
+                "intercept": -0.08361037236360468
+              },
+              "mean_abs_forecast_shift": 0.3505185511686264,
+              "max_abs_forecast_shift": 7.086383495396917
+            },
+            "0001512074": {
+              "mae": 1.2628049401866712,
+              "rmse": 7.129968782120256,
+              "coefficients": {
+                "asset_growth": 0.16290913043528663,
+                "revenue_growth": 0.15901162533549001,
+                "cash": 1.8654714847334095,
+                "intercept": -0.2772064770112824
+              },
+              "mean_abs_forecast_shift": 0.008120330273654632,
+              "max_abs_forecast_shift": 0.043151428072592424
+            },
+            "joint": {
+              "mae": 1.2471438968674649,
+              "rmse": 8.271106016808362,
+              "coefficients": {
+                "asset_growth": 0.056440575198655835,
+                "revenue_growth": 0.060879849213975525,
+                "cash": 0.49808899214924307,
+                "intercept": -0.03890335964547213
+              },
+              "mean_abs_forecast_shift": 0.3449633030930344,
+              "max_abs_forecast_shift": 8.929680206966443
+            }
+          }
+        }
+      }
+    },
+    "2019": {
+      "train_n": 157,
+      "eligible_anchors": 108,
+      "latest_matured": "2018-05-17 03:59:59.999999+00:00",
+      "fits": {
+        "full": {
+          "target_limits": [
+            -5.075854439040893,
+            0.3067299488577663
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.0935442054672623,
+          "transform": {
+            "clip_low": {
+              "asset_growth": -0.601916709034122,
+              "revenue_growth": -0.5157733943872357,
+              "cash": -5.218211683511651
+            },
+            "clip_high": {
+              "asset_growth": 2.294336698621053,
+              "revenue_growth": 3.8989261720092605,
+              "cash": 0.3903187670043452
+            },
+            "mean": {
+              "asset_growth": 0.12412692726860763,
+              "revenue_growth": 0.20008586418174382,
+              "cash": -0.0704144552688566
+            },
+            "sd": {
+              "asset_growth": 0.4018716012808674,
+              "revenue_growth": 0.571161944996298,
+              "cash": 0.7427594915658302
+            },
+            "industry_groups": [],
+            "columns": [
+              "asset_growth",
+              "revenue_growth",
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              0.12338636012377151,
+              0.16704100634238603,
+              1.6431381404036425,
+              -0.21128971101498298
+            ],
+            "winsor": [
+              0.019819466453226676,
+              0.01157538490344786,
+              0.7247978340461437,
+              -0.0844221492577422
+            ],
+            "lad": [
+              -0.0034303421932490043,
+              0.03052228973597727,
+              0.8171918873728453,
+              -0.07931258816940352
+            ],
+            "huber": [
+              -0.010036211529410578,
+              0.03776878971020992,
+              0.8161628460647615,
+              -0.08073685676424355
+            ]
+          }
+        },
+        "_cash": {
+          "target_limits": [
+            -5.075854439040893,
+            0.3067299488577663
+          ],
+          "lad_success": true,
+          "huber_success": true,
+          "huber_threshold": 0.09309931176718093,
+          "transform": {
+            "clip_low": {
+              "cash": -5.218211683511651
+            },
+            "clip_high": {
+              "cash": 0.3903187670043452
+            },
+            "mean": {
+              "cash": -0.0704144552688566
+            },
+            "sd": {
+              "cash": 0.7427594915658302
+            },
+            "industry_groups": [],
+            "columns": [
+              "cash",
+              "intercept"
+            ]
+          },
+          "coefficients": {
+            "ols": [
+              1.6028510790374788,
+              -0.21128971101498306
+            ],
+            "winsor": [
+              0.7219852865665118,
+              -0.08442214925774227
+            ],
+            "lad": [
+              0.7977423813541215,
+              -0.07674373781032465
+            ],
+            "huber": [
+              0.808149028366942,
+              -0.0825635546758574
+            ]
+          }
+        }
+      },
+      "influence": {
+        "target": {
+          "case_share_squared_targets": 0.9974259264689865,
+          "coefficients": {
+            "asset_growth": 0.8213153253881723,
+            "revenue_growth": 0.2647430056111992,
+            "cash": 1.9383219071839641,
+            "intercept": -0.987401813219046
+          },
+          "full": {
+            "mae": 1.5508847439650049,
+            "rmse": 1.9283113470519837
+          },
+          "cases": {
+            "0001100734": {
+              "residual": 8.706903542715635,
+              "leverage": 0.31620610092795326,
+              "cooks_distance": 0.13337876905282853
+            },
+            "0001314196": {
+              "residual": -9.13661327160195,
+              "leverage": 0.3305317660452036,
+              "cooks_distance": 0.16016336215029814
+            },
+            "0001512074": {
+              "residual": -119.43581375246897,
+              "leverage": 0.012848573439624957,
+              "cooks_distance": 0.4893233482114245
+            }
+          },
+          "deletions": {
+            "0001100734": {
+              "mae": 1.8081355266406145,
+              "rmse": 2.483707263648465,
+              "coefficients": {
+                "asset_growth": 0.9583209827985066,
+                "revenue_growth": 0.31028151993007025,
+                "cash": 2.076057618321777,
+                "intercept": -0.9577979307612482
+              },
+              "mean_abs_forecast_shift": 0.5047832937077191,
+              "max_abs_forecast_shift": 3.2369288590300958
+            },
+            "0001314196": {
+              "mae": 1.4925835117714463,
+              "rmse": 1.8579825223515825,
+              "coefficients": {
+                "asset_growth": 0.7904314409994897,
+                "revenue_growth": 0.24143286455468607,
+                "cash": 1.2716686822579004,
+                "intercept": -0.8366903374656584
+              },
+              "mean_abs_forecast_shift": 0.0622710285266738,
+              "max_abs_forecast_shift": 0.2968422709520073
+            },
+            "0001512074": {
+              "mae": 0.5364465658795463,
+              "rmse": 0.9428306996964004,
+              "coefficients": {
+                "asset_growth": 0.1280513296657846,
+                "revenue_growth": 0.16815132963608184,
+                "cash": 1.651097516104646,
+                "intercept": -0.2119692422064885
+              },
+              "mean_abs_forecast_shift": 1.0930475914029398,
+              "max_abs_forecast_shift": 3.259003941374984
+            },
+            "joint": {
+              "mae": 0.28912685310372754,
+              "rmse": 0.5244267454352994,
+              "coefficients": {
+                "asset_growth": 0.015121949083388132,
+                "revenue_growth": 0.08233544988671967,
+                "cash": 0.453281798331631,
+                "intercept": -0.019241573226163516
+              },
+              "mean_abs_forecast_shift": 1.3056795009101911,
+              "max_abs_forecast_shift": 4.026480651385703
+            }
+          }
+        },
+        "target_as_filed": {
+          "case_share_squared_targets": 0.9404230678324587,
+          "coefficients": {
+            "asset_growth": 0.12338636012377151,
+            "revenue_growth": 0.16704100634238603,
+            "cash": 1.6431381404036425,
+            "intercept": -0.21128971101498298
+          },
+          "full": {
+            "mae": 0.5340334209213958,
+            "rmse": 0.9399147804494792
+          },
+          "cases": {
+            "0001100734": {
+              "residual": 5.720464357432364,
+              "leverage": 0.31620610092795326,
+              "cooks_distance": 3.350073218062024
+            },
+            "0001314196": {
+              "residual": -12.783405046679187,
+              "leverage": 0.3305317660452036,
+              "cooks_distance": 18.243925230265628
+            },
+            "0001512074": {
+              "residual": 0.8481927587884328,
+              "leverage": 0.012848573439624957,
+              "cooks_distance": 0.0014359800502798655
+            }
+          },
+          "deletions": {
+            "0001100734": {
+              "mae": 0.7839291631785491,
+              "rmse": 1.3097181287355777,
+              "coefficients": {
+                "asset_growth": 0.22358233668260033,
+                "revenue_growth": 0.16587935464035264,
+                "cash": 1.483611848615152,
+                "intercept": -0.17671075097895403
+              },
+              "mean_abs_forecast_shift": 0.2650604857321186,
+              "max_abs_forecast_shift": 1.6307464587400933
+            },
+            "0001314196": {
+              "mae": 0.24238722993682155,
+              "rmse": 0.4367333119570166,
+              "coefficients": {
+                "asset_growth": 0.04687379317519131,
+                "revenue_growth": 0.025727364660179528,
+                "cash": 0.6226407265544315,
+                "intercept": -0.05560315768336428
+              },
+              "mean_abs_forecast_shift": 0.35315534288652173,
+              "max_abs_forecast_shift": 1.9563247856806272
+            },
+            "0001512074": {
+              "mae": 0.5364465658795463,
+              "rmse": 0.9428306996964004,
+              "coefficients": {
+                "asset_growth": 0.1280513296657846,
+                "revenue_growth": 0.16815132963608184,
+                "cash": 1.651097516104646,
+                "intercept": -0.2119692422064885
+              },
+              "mean_abs_forecast_shift": 0.007544011504869412,
+              "max_abs_forecast_shift": 0.03128546494239748
+            },
+            "joint": {
+              "mae": 0.28912685310372754,
+              "rmse": 0.5244267454352994,
+              "coefficients": {
+                "asset_growth": 0.015121949083388132,
+                "revenue_growth": 0.08233544988671967,
+                "cash": 0.453281798331631,
+                "intercept": -0.019241573226163516
+              },
+              "mean_abs_forecast_shift": 0.2826142926899954,
+              "max_abs_forecast_shift": 1.6644390640091822
+            }
+          }
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "target": {
+      "2014": {
+        "selected": 150,
+        "labels": 72,
+        "common_forecasts": 0,
+        "matched": 0,
+        "models": {
+          "median": {
+            "n": 0,
+            "issuers": 0
+          },
+          "persistence": {
+            "n": 0,
+            "issuers": 0
+          },
+          "growth_cfo": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor_cash": {
+            "n": 0,
+            "issuers": 0
+          }
+        }
+      },
+      "2015": {
+        "selected": 150,
+        "labels": 52,
+        "common_forecasts": 0,
+        "matched": 0,
+        "models": {
+          "median": {
+            "n": 0,
+            "issuers": 0
+          },
+          "persistence": {
+            "n": 0,
+            "issuers": 0
+          },
+          "growth_cfo": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor_cash": {
+            "n": 0,
+            "issuers": 0
+          }
+        }
+      },
+      "2016": {
+        "selected": 150,
+        "labels": 56,
+        "common_forecasts": 61,
+        "matched": 39,
+        "models": {
+          "median": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.2687985179390213,
+            "rmse": 19.543814246898293,
+            "rho": null,
+            "r2_n": 39,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.08225668473839491,
+            "gain_ci": [
+              -0.15804571851031202,
+              -0.025891384128529933
+            ],
+            "r2_vs_persistence": -0.0069852496131055375
+          },
+          "persistence": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.1865418332006263,
+            "rmse": 19.475910573168495,
+            "rho": 0.7111336032388664,
+            "r2_n": 39,
+            "r2_vs_median": 0.006936794372896071,
+            "persistence_pair_n": 39,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.2113616112798895,
+            "rmse": 19.42801553481131,
+            "rho": 0.6554655870445345,
+            "r2_n": 39,
+            "r2_vs_median": 0.011815058428846892,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.024819778079263256,
+            "gain_ci": [
+              -0.050476950858445654,
+              0.003924748875577122
+            ],
+            "r2_vs_persistence": 0.004912339948060285
+          },
+          "ols": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.2113616112798895,
+            "rmse": 19.42801553481131,
+            "rho": 0.6554655870445345,
+            "r2_n": 39,
+            "r2_vs_median": 0.011815058428846892,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.024819778079263256,
+            "gain_ci": [
+              -0.050476950858445654,
+              0.003924748875577122
+            ],
+            "r2_vs_persistence": 0.004912339948060285,
+            "growth_gain": -0.01683600418559125,
+            "growth_ci": [
+              -0.03436475998777146,
+              -0.0008234333097061499
+            ]
+          },
+          "lad": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.183513709993817,
+            "rmse": 19.461567638329985,
+            "rho": 0.6848178137651822,
+            "r2_n": 39,
+            "r2_vs_median": 0.00839892843237644,
+            "persistence_pair_n": 39,
+            "mae_gain": 0.003028123206809272,
+            "gain_ci": [
+              -0.005265066940057536,
+              0.011678437547552389
+            ],
+            "r2_vs_persistence": 0.00147234743085356,
+            "growth_gain": 0.013371877947265944,
+            "growth_ci": [
+              -0.0033685640400263027,
+              0.03479948146036154
+            ]
+          },
+          "huber": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.1838592865664324,
+            "rmse": 19.460856508082763,
+            "rho": 0.6827935222672066,
+            "r2_n": 39,
+            "r2_vs_median": 0.008471393779974301,
+            "persistence_pair_n": 39,
+            "mae_gain": 0.002682546634193542,
+            "gain_ci": [
+              -0.006015852468867627,
+              0.011912806582988128
+            ],
+            "r2_vs_persistence": 0.0015453189669927259,
+            "growth_gain": 0.008592558511651313,
+            "growth_ci": [
+              -0.005126379779011484,
+              0.02651486103178399
+            ]
+          },
+          "winsor": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.193406767513987,
+            "rmse": 19.44878357535764,
+            "rho": 0.6781376518218624,
+            "r2_n": 39,
+            "r2_vs_median": 0.009701241503685343,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.0068649343133607285,
+            "gain_ci": [
+              -0.02376716867456122,
+              0.010775370219476128
+            ],
+            "r2_vs_persistence": 0.002783757484040028,
+            "growth_gain": -0.0016925147925747912,
+            "growth_ci": [
+              -0.008828785813940986,
+              0.005555789155950083
+            ]
+          },
+          "ols_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.194525607094298,
+            "rmse": 19.4452627351265,
+            "rho": 0.7111336032388664,
+            "r2_n": 39,
+            "r2_vs_median": 0.010059759361284226,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.007983773893672011,
+            "gain_ci": [
+              -0.024784310044171944,
+              0.009979388456240383
+            ],
+            "r2_vs_persistence": 0.0031447796783650173
+          },
+          "lad_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.196885587941083,
+            "rmse": 19.484286508561446,
+            "rho": 0.7111336032388664,
+            "r2_n": 39,
+            "r2_vs_median": 0.006082444397254694,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.010343754740456674,
+            "gain_ci": [
+              -0.024886668378699836,
+              0.00013347778765330844
+            ],
+            "r2_vs_persistence": -0.0008603178234782849
+          },
+          "huber_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.1924518450780837,
+            "rmse": 19.47902691849904,
+            "rho": 0.7111336032388664,
+            "r2_n": 39,
+            "r2_vs_median": 0.006618968362527289,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.005910011877457771,
+            "gain_ci": [
+              -0.015756074536964614,
+              8.786084900375445e-05
+            ],
+            "r2_vs_persistence": -0.00032004610438485237
+          },
+          "winsor_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 3.191714252721412,
+            "rmse": 19.45949280772182,
+            "rho": 0.7111336032388664,
+            "r2_n": 39,
+            "r2_vs_median": 0.008610349693082497,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.005172419520785939,
+            "gain_ci": [
+              -0.01703156225566335,
+              0.006966608382119886
+            ],
+            "r2_vs_persistence": 0.0016852455218392404
+          }
+        }
+      },
+      "2017": {
+        "selected": 150,
+        "labels": 46,
+        "common_forecasts": 50,
+        "matched": 30,
+        "models": {
+          "median": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.13860616646287646,
+            "rmse": 0.23738450689089446,
+            "rho": null,
+            "r2_n": 30,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.06180315722736352,
+            "gain_ci": [
+              -0.12980510796452185,
+              -0.002000822843321543
+            ],
+            "r2_vs_persistence": -0.7419511202402342
+          },
+          "persistence": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.07680300923551298,
+            "rmse": 0.1798599170307561,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.42593107901782623,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.14317815589692826,
+            "rmse": 0.24285060092191008,
+            "rho": 0.6453837597330366,
+            "r2_n": 30,
+            "r2_vs_median": -0.04658287220474944,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.06637514666141532,
+            "gain_ci": [
+              -0.10036790725162019,
+              -0.03408624344888347
+            ],
+            "r2_vs_persistence": -0.8230962066613052
+          },
+          "ols": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.14317815589692826,
+            "rmse": 0.24285060092191008,
+            "rho": 0.6453837597330366,
+            "r2_n": 30,
+            "r2_vs_median": -0.04658287220474944,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.06637514666141532,
+            "gain_ci": [
+              -0.10036790725162019,
+              -0.03408624344888347
+            ],
+            "r2_vs_persistence": -0.8230962066613052,
+            "growth_gain": 0.021888886432517803,
+            "growth_ci": [
+              -0.011229781021450499,
+              0.05517397882793381
+            ]
+          },
+          "lad": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06733218912147183,
+            "rmse": 0.1422865211360941,
+            "rho": 0.6484983314794216,
+            "r2_n": 30,
+            "r2_vs_median": 0.6407284890925928,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.00947082011404113,
+            "gain_ci": [
+              -0.0012085360217885617,
+              0.025600457361622777
+            ],
+            "r2_vs_persistence": 0.37416658910444067,
+            "growth_gain": 0.001970184956142126,
+            "growth_ci": [
+              -0.003971825373844797,
+              0.010739677156405092
+            ]
+          },
+          "huber": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06823572522006846,
+            "rmse": 0.1419639232901265,
+            "rho": 0.6484983314794216,
+            "r2_n": 30,
+            "r2_vs_median": 0.6423557525571422,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.008567284015444536,
+            "gain_ci": [
+              -0.0022843953491459117,
+              0.024908338931939084
+            ],
+            "r2_vs_persistence": 0.37700120251943814,
+            "growth_gain": 0.0012475564684079404,
+            "growth_ci": [
+              -0.003717232837125625,
+              0.008073975249328699
+            ]
+          },
+          "winsor": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.09031197737698643,
+            "rmse": 0.14497643728070733,
+            "rho": 0.6453837597330366,
+            "r2_n": 30,
+            "r2_vs_median": 0.6270160841973891,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.01350896814147346,
+            "gain_ci": [
+              -0.03091840502931433,
+              0.010161606542635006
+            ],
+            "r2_vs_persistence": 0.3502802500360529,
+            "growth_gain": -0.006417088187029256,
+            "growth_ci": [
+              -0.011516122721445692,
+              -0.00047715212622757115
+            ]
+          },
+          "ols_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.1650670423294461,
+            "rmse": 0.26724483292358425,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": -0.26740055283479913,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.0882640330939331,
+            "gain_ci": [
+              -0.14010552848546426,
+              -0.044043376115859914
+            ],
+            "r2_vs_persistence": -1.2077498128036703
+          },
+          "lad_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06930237407761398,
+            "rmse": 0.14542564199620422,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.6247011466114081,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.007500635157899004,
+            "gain_ci": [
+              -0.006167817759674384,
+              0.024407516136369725
+            ],
+            "r2_vs_persistence": 0.34624774191486685
+          },
+          "huber_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06948328168847637,
+            "rmse": 0.14409139013001443,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.6315561424450793,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.007319727547036595,
+            "gain_ci": [
+              -0.005709220703988851,
+              0.024097641930959215
+            ],
+            "r2_vs_persistence": 0.3581888095865726
+          },
+          "winsor_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.08389488918995716,
+            "rmse": 0.13922725573301042,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.6560116106339464,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.007091879954444203,
+            "gain_ci": [
+              -0.023137653464022315,
+              0.016813620504955013
+            ],
+            "r2_vs_persistence": 0.40078903979416913
+          }
+        }
+      },
+      "2018": {
+        "selected": 150,
+        "labels": 86,
+        "common_forecasts": 83,
+        "matched": 59,
+        "models": {
+          "median": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.3898592517592383,
+            "rmse": 8.648314336544026,
+            "rho": null,
+            "r2_n": 59,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.4070064554877683,
+            "gain_ci": [
+              -0.20619280003324186,
+              1.559367258396067
+            ],
+            "r2_vs_persistence": 0.5435942528710849
+          },
+          "persistence": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.796865707247006,
+            "rmse": 12.801354196724203,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": -1.1910328831103492,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 2.3105553859459302,
+            "rmse": 6.899650446802411,
+            "rho": 0.20958503798947986,
+            "r2_n": 59,
+            "r2_vs_median": 0.3635104978820045,
+            "persistence_pair_n": 59,
+            "mae_gain": -0.5136896786989243,
+            "gain_ci": [
+              -1.5324812461301143,
+              1.2788937227949384
+            ],
+            "r2_vs_persistence": 0.709502533246125
+          },
+          "ols": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.2606252065016375,
+            "rmse": 7.135270079088355,
+            "rho": 0.6846288720046757,
+            "r2_n": 59,
+            "r2_vs_median": 0.3192966310419021,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.536240500745369,
+            "gain_ci": [
+              -0.3043990959905598,
+              2.105951823873116
+            ],
+            "r2_vs_persistence": 0.6893230703175097,
+            "growth_gain": -0.03732457739880373,
+            "growth_ci": [
+              -0.10931113906340058,
+              0.04153233289930101
+            ]
+          },
+          "lad": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1491791790069568,
+            "rmse": 7.80491461658009,
+            "rho": 0.7762127410870837,
+            "r2_n": 59,
+            "r2_vs_median": 0.18553321099615783,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6476865282400495,
+            "gain_ci": [
+              -0.013659320911200874,
+              1.9566942103812668
+            ],
+            "r2_vs_persistence": 0.6282726766530129,
+            "growth_gain": 0.0009988370298554966,
+            "growth_ci": [
+              -0.013958368056589182,
+              0.01592600629468419
+            ]
+          },
+          "huber": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1496599593134067,
+            "rmse": 7.8198482902162985,
+            "rho": 0.7690239625949737,
+            "r2_n": 59,
+            "r2_vs_median": 0.18241347991851398,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6472057479336,
+            "gain_ci": [
+              -0.011976905299110992,
+              1.952033098522939
+            ],
+            "r2_vs_persistence": 0.6268488134596795,
+            "growth_gain": 0.0012468108502971056,
+            "growth_ci": [
+              -0.012884224571509638,
+              0.015445368452559031
+            ]
+          },
+          "winsor": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1643303080366614,
+            "rmse": 7.906674333802813,
+            "rho": 0.7927527761542958,
+            "r2_n": 59,
+            "r2_vs_median": 0.1641568848386623,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6325353992103449,
+            "gain_ci": [
+              -0.0169745462008028,
+              1.9169284305270018
+            ],
+            "r2_vs_persistence": 0.6185163985422297,
+            "growth_gain": -0.003918970693894203,
+            "growth_ci": [
+              -0.015877286135608175,
+              0.009216165506100315
+            ]
+          },
+          "ols_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.2233006291028339,
+            "rmse": 7.060579599645985,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.3334729575216765,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.5735650781441728,
+            "gain_ci": [
+              -0.27269795313822254,
+              2.1419844279215967
+            ],
+            "r2_vs_persistence": 0.6957932271960545
+          },
+          "lad_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1501780160368125,
+            "rmse": 7.772592213839222,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.19226512648030736,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6466876912101939,
+            "gain_ci": [
+              -0.018184423447780592,
+              1.9646014996547252
+            ],
+            "r2_vs_persistence": 0.6313451615691649
+          },
+          "huber_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1509067701637035,
+            "rmse": 7.790268222892552,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.18858713511371272,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6459589370833029,
+            "gain_ci": [
+              -0.0145635881517594,
+              1.9580441069827075
+            ],
+            "r2_vs_persistence": 0.6296665051715605
+          },
+          "winsor_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1604113373427671,
+            "rmse": 7.907336338159517,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.1640169132336916,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6364543699042392,
+            "gain_ci": [
+              -0.007310182212431329,
+              1.9164123332800413
+            ],
+            "r2_vs_persistence": 0.6184525146972863
+          }
+        }
+      },
+      "2019": {
+        "selected": 150,
+        "labels": 62,
+        "common_forecasts": 108,
+        "matched": 42,
+        "models": {
+          "median": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.36822346076551565,
+            "rmse": 0.654693748106014,
+            "rho": null,
+            "r2_n": 42,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.18035496088759467,
+            "gain_ci": [
+              -0.33330879297259347,
+              -0.05235537462231183
+            ],
+            "r2_vs_persistence": -2.967918488148044
+          },
+          "persistence": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.1878684998779209,
+            "rmse": 0.32866754643022034,
+            "rho": 0.8536585365853658,
+            "r2_n": 42,
+            "r2_vs_median": 0.7479786938701121,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 1.5508847439650049,
+            "rmse": 1.9283113470519837,
+            "rho": 0.012397698727817843,
+            "r2_n": 42,
+            "r2_vs_median": -7.675168645810098,
+            "persistence_pair_n": 42,
+            "mae_gain": -1.363016244087084,
+            "gain_ci": [
+              -1.679966511155826,
+              -1.0802521610557665
+            ],
+            "r2_vs_persistence": -33.42236205751212
+          },
+          "ols": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.5340334209213958,
+            "rmse": 0.9399147804494792,
+            "rho": 0.4703832752613241,
+            "r2_n": 42,
+            "r2_vs_median": -1.061107153979112,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.3461649210434748,
+            "gain_ci": [
+              -0.5293257102938581,
+              -0.1810094459578282
+            ],
+            "r2_vs_persistence": -7.1783051823279145,
+            "growth_gain": -0.11341286806210557,
+            "growth_ci": [
+              -0.26322876094289205,
+              0.046645700011233394
+            ]
+          },
+          "lad": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21182187207108363,
+            "rmse": 0.37581257973239157,
+            "rho": 0.7763552386354429,
+            "r2_n": 42,
+            "r2_vs_median": 0.6704917905184822,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.023953372193162764,
+            "gain_ci": [
+              -0.046849535052618047,
+              -0.0016267521347562504
+            ],
+            "r2_vs_persistence": -0.30746171639827313,
+            "growth_gain": -0.0272904922037051,
+            "growth_ci": [
+              -0.04531015677309125,
+              -0.010556519738436144
+            ]
+          },
+          "huber": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21566174226796084,
+            "rmse": 0.3810100343636535,
+            "rho": 0.7288712422007942,
+            "r2_n": 42,
+            "r2_vs_median": 0.6613146280557252,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.027793242390039927,
+            "gain_ci": [
+              -0.053126300255264935,
+              -0.0024709864131676044
+            ],
+            "r2_vs_persistence": -0.34387594900298457,
+            "growth_gain": -0.03177239740671013,
+            "growth_ci": [
+              -0.05316465178191201,
+              -0.012116611939161965
+            ]
+          },
+          "winsor": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.20396400855368904,
+            "rmse": 0.35514318216651436,
+            "rho": 0.7915890122356374,
+            "r2_n": 42,
+            "r2_vs_median": 0.7057404435018821,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.01609550867576815,
+            "gain_ci": [
+              -0.034717145582763356,
+              0.002426955893974487
+            ],
+            "r2_vs_persistence": -0.16759793454312577,
+            "growth_gain": -0.021845055613263217,
+            "growth_ci": [
+              -0.03856603867079992,
+              -0.0069528542684448875
+            ]
+          },
+          "ols_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.4206205528592902,
+            "rmse": 0.802399217139286,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": -0.5021199189872814,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.2327520529813692,
+            "gain_ci": [
+              -0.3940540127574127,
+              -0.10457493062527647
+            ],
+            "r2_vs_persistence": -4.9602893979650755
+          },
+          "lad_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18453137986737855,
+            "rmse": 0.3350283788274324,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7381293632430532,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003337120010542341,
+            "gain_ci": [
+              -0.010421618055913571,
+              0.018426279078767004
+            ],
+            "r2_vs_persistence": -0.03908134109098982
+          },
+          "huber_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18388934486125072,
+            "rmse": 0.33697722852821915,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7350739155296067,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003979155016670198,
+            "gain_ci": [
+              -0.012399403659252307,
+              0.021524245635045
+            ],
+            "r2_vs_persistence": -0.051205108562744295
+          },
+          "winsor_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18211895294042588,
+            "rmse": 0.3211331322217298,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7594009860531038,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.005749546937495065,
+            "gain_ci": [
+              -0.0028755015660742417,
+              0.017644959697206506
+            ],
+            "r2_vs_persistence": 0.04532272432992146
+          }
+        }
+      },
+      "development": {
+        "selected": 750,
+        "labels": 312,
+        "common_forecasts": 194,
+        "matched": 128,
+        "models": {
+          "median": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.669086117557056,
+            "rmse": 12.282789022669773,
+            "rho": -0.18769669746070003,
+            "r2_n": 128,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.1480568394700002,
+            "gain_ci": [
+              -0.14109228427658396,
+              0.6934974684976609
+            ],
+            "r2_vs_persistence": 0.21059583729728515
+          },
+          "persistence": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.8171429570270559,
+            "rmse": 13.824431664439834,
+            "rho": 0.7098116187511444,
+            "r2_n": 128,
+            "r2_vs_median": -0.26677821988708517,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 2.0770407444346364,
+            "rmse": 11.703010567077566,
+            "rho": 0.335189296832082,
+            "r2_n": 128,
+            "r2_vs_median": 0.09217694055526315,
+            "persistence_pair_n": 128,
+            "mae_gain": -0.2598977874075802,
+            "gain_ci": [
+              -0.7591379444224109,
+              0.592695841453204
+            ],
+            "r2_vs_persistence": 0.2833606978768106
+          },
+          "ols": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.5930885523470324,
+            "rmse": 11.76795359647183,
+            "rho": 0.6646390313129463,
+            "r2_n": 128,
+            "r2_vs_median": 0.08207349537814257,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.22405440468002374,
+            "gain_ci": [
+              -0.1689104621259844,
+              0.9522527826987597
+            ],
+            "r2_vs_persistence": 0.27538499619635304,
+            "growth_gain": -0.01720380966243707,
+            "growth_ci": [
+              -0.05157554894777387,
+              0.020868399865605354
+            ]
+          },
+          "lad": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.5154575931626053,
+            "rmse": 11.978510766840301,
+            "rho": 0.7166441585790148,
+            "r2_n": 128,
+            "r2_vs_median": 0.04893177815633454,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.30168536386445083,
+            "gain_ci": [
+              -0.004693941047221797,
+              0.9248411528661449
+            ],
+            "r2_vs_persistence": 0.24922278666234143,
+            "growth_gain": 0.0049964076046024215,
+            "growth_ci": [
+              -0.004353966346581376,
+              0.014512752013011014
+            ]
+          },
+          "huber": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.5159962619701868,
+            "rmse": 11.982646543348995,
+            "rho": 0.7146584874565097,
+            "r2_n": 128,
+            "r2_vs_median": 0.04827492110241316,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.3011466950568693,
+            "gain_ci": [
+              -0.004170589841787187,
+              0.9219112615393146
+            ],
+            "r2_vs_persistence": 0.24870426096967524,
+            "growth_gain": 0.0034851430951106928,
+            "growth_ci": [
+              -0.0050051381386061805,
+              0.01233595256520861
+            ]
+          },
+          "winsor": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.5308414955352978,
+            "rmse": 12.002928388500429,
+            "rho": 0.7211762955502655,
+            "r2_n": 128,
+            "r2_vs_median": 0.045050411970700366,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.2863014614917584,
+            "gain_ci": [
+              -0.015101391678972271,
+              0.8954383350606698
+            ],
+            "r2_vs_persistence": 0.24615882003842826,
+            "growth_gain": -0.0038260936989144723,
+            "growth_ci": [
+              -0.010163842521101743,
+              0.0026874841253062445
+            ]
+          },
+          "ols_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.575884742684595,
+            "rmse": 11.755985622160503,
+            "rho": 0.6819893334554111,
+            "r2_n": 128,
+            "r2_vs_median": 0.08393960311115634,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.2412582143424608,
+            "gain_ci": [
+              -0.15432292875523038,
+              0.9792053284634656
+            ],
+            "r2_vs_persistence": 0.2768581094088458
+          },
+          "lad_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.5204540007672076,
+            "rmse": 11.980085057253802,
+            "rho": 0.7084382439113716,
+            "r2_n": 128,
+            "r2_vs_median": 0.04868177112243299,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.2966889562598485,
+            "gain_ci": [
+              -0.011445488057104982,
+              0.9224285797988677
+            ],
+            "r2_vs_persistence": 0.24902543006907463
+          },
+          "huber_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.5194814050652972,
+            "rmse": 11.982767062251199,
+            "rho": 0.7097772843801501,
+            "r2_n": 128,
+            "r2_vs_median": 0.04825577651058843,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.29766155196175864,
+            "gain_ci": [
+              -0.008178013393311248,
+              0.9206469352678907
+            ],
+            "r2_vs_persistence": 0.24868914814919552
+          },
+          "winsor_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.5270154018363833,
+            "rmse": 12.008400767080655,
+            "rho": 0.703001968503937,
+            "r2_n": 128,
+            "r2_vs_median": 0.044179451687330173,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.2901275551906729,
+            "gain_ci": [
+              -0.008697061027985564,
+              0.8988310859755897
+            ],
+            "r2_vs_persistence": 0.24547128036518717
+          }
+        }
+      },
+      "exploratory_2019": {
+        "selected": 150,
+        "labels": 62,
+        "common_forecasts": 108,
+        "matched": 42,
+        "models": {
+          "median": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.36822346076551565,
+            "rmse": 0.654693748106014,
+            "rho": null,
+            "r2_n": 42,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.18035496088759467,
+            "gain_ci": [
+              -0.33330879297259347,
+              -0.05235537462231183
+            ],
+            "r2_vs_persistence": -2.967918488148044
+          },
+          "persistence": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.1878684998779209,
+            "rmse": 0.32866754643022034,
+            "rho": 0.8536585365853658,
+            "r2_n": 42,
+            "r2_vs_median": 0.7479786938701121,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 1.5508847439650049,
+            "rmse": 1.9283113470519837,
+            "rho": 0.012397698727817843,
+            "r2_n": 42,
+            "r2_vs_median": -7.675168645810098,
+            "persistence_pair_n": 42,
+            "mae_gain": -1.363016244087084,
+            "gain_ci": [
+              -1.679966511155826,
+              -1.0802521610557665
+            ],
+            "r2_vs_persistence": -33.42236205751212
+          },
+          "ols": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.5340334209213958,
+            "rmse": 0.9399147804494792,
+            "rho": 0.4703832752613241,
+            "r2_n": 42,
+            "r2_vs_median": -1.061107153979112,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.3461649210434748,
+            "gain_ci": [
+              -0.5293257102938581,
+              -0.1810094459578282
+            ],
+            "r2_vs_persistence": -7.1783051823279145,
+            "growth_gain": -0.11341286806210557,
+            "growth_ci": [
+              -0.26322876094289205,
+              0.046645700011233394
+            ]
+          },
+          "lad": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21182187207108363,
+            "rmse": 0.37581257973239157,
+            "rho": 0.7763552386354429,
+            "r2_n": 42,
+            "r2_vs_median": 0.6704917905184822,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.023953372193162764,
+            "gain_ci": [
+              -0.046849535052618047,
+              -0.0016267521347562504
+            ],
+            "r2_vs_persistence": -0.30746171639827313,
+            "growth_gain": -0.0272904922037051,
+            "growth_ci": [
+              -0.04531015677309125,
+              -0.010556519738436144
+            ]
+          },
+          "huber": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21566174226796084,
+            "rmse": 0.3810100343636535,
+            "rho": 0.7288712422007942,
+            "r2_n": 42,
+            "r2_vs_median": 0.6613146280557252,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.027793242390039927,
+            "gain_ci": [
+              -0.053126300255264935,
+              -0.0024709864131676044
+            ],
+            "r2_vs_persistence": -0.34387594900298457,
+            "growth_gain": -0.03177239740671013,
+            "growth_ci": [
+              -0.05316465178191201,
+              -0.012116611939161965
+            ]
+          },
+          "winsor": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.20396400855368904,
+            "rmse": 0.35514318216651436,
+            "rho": 0.7915890122356374,
+            "r2_n": 42,
+            "r2_vs_median": 0.7057404435018821,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.01609550867576815,
+            "gain_ci": [
+              -0.034717145582763356,
+              0.002426955893974487
+            ],
+            "r2_vs_persistence": -0.16759793454312577,
+            "growth_gain": -0.021845055613263217,
+            "growth_ci": [
+              -0.03856603867079992,
+              -0.0069528542684448875
+            ]
+          },
+          "ols_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.4206205528592902,
+            "rmse": 0.802399217139286,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": -0.5021199189872814,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.2327520529813692,
+            "gain_ci": [
+              -0.3940540127574127,
+              -0.10457493062527647
+            ],
+            "r2_vs_persistence": -4.9602893979650755
+          },
+          "lad_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18453137986737855,
+            "rmse": 0.3350283788274324,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7381293632430532,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003337120010542341,
+            "gain_ci": [
+              -0.010421618055913571,
+              0.018426279078767004
+            ],
+            "r2_vs_persistence": -0.03908134109098982
+          },
+          "huber_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18388934486125072,
+            "rmse": 0.33697722852821915,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7350739155296067,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003979155016670198,
+            "gain_ci": [
+              -0.012399403659252307,
+              0.021524245635045
+            ],
+            "r2_vs_persistence": -0.051205108562744295
+          },
+          "winsor_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18211895294042588,
+            "rmse": 0.3211331322217298,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7594009860531038,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.005749546937495065,
+            "gain_ci": [
+              -0.0028755015660742417,
+              0.017644959697206506
+            ],
+            "r2_vs_persistence": 0.04532272432992146
+          }
+        }
+      }
+    },
+    "target_as_filed": {
+      "2014": {
+        "selected": 150,
+        "labels": 72,
+        "common_forecasts": 0,
+        "matched": 0,
+        "models": {
+          "median": {
+            "n": 0,
+            "issuers": 0
+          },
+          "persistence": {
+            "n": 0,
+            "issuers": 0
+          },
+          "growth_cfo": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor_cash": {
+            "n": 0,
+            "issuers": 0
+          }
+        }
+      },
+      "2015": {
+        "selected": 150,
+        "labels": 52,
+        "common_forecasts": 0,
+        "matched": 0,
+        "models": {
+          "median": {
+            "n": 0,
+            "issuers": 0
+          },
+          "persistence": {
+            "n": 0,
+            "issuers": 0
+          },
+          "growth_cfo": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor": {
+            "n": 0,
+            "issuers": 0
+          },
+          "ols_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "lad_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "huber_cash": {
+            "n": 0,
+            "issuers": 0
+          },
+          "winsor_cash": {
+            "n": 0,
+            "issuers": 0
+          }
+        }
+      },
+      "2016": {
+        "selected": 150,
+        "labels": 56,
+        "common_forecasts": 61,
+        "matched": 39,
+        "models": {
+          "median": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.14444979880984507,
+            "rmse": 0.2701495442951984,
+            "rho": null,
+            "r2_n": 39,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.0707708273642943,
+            "gain_ci": [
+              -0.14513184270079715,
+              -0.018124688789629945
+            ],
+            "r2_vs_persistence": -6.2995732848921895
+          },
+          "persistence": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.07367897144555079,
+            "rmse": 0.09998975465301185,
+            "rho": 0.7101214574898785,
+            "r2_n": 39,
+            "r2_vs_median": 0.8630056907477477,
+            "persistence_pair_n": 39,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.11390155808023514,
+            "rmse": 0.15335899032142006,
+            "rho": 0.6544534412955466,
+            "r2_n": 39,
+            "r2_vs_median": 0.6777373287831823,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.0402225866346843,
+            "gain_ci": [
+              -0.06744710402363895,
+              -0.015703408615916827
+            ],
+            "r2_vs_persistence": -1.3523799855322776
+          },
+          "ols": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.11390155808023514,
+            "rmse": 0.15335899032142006,
+            "rho": 0.6544534412955466,
+            "r2_n": 39,
+            "r2_vs_median": 0.6777373287831823,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.0402225866346843,
+            "gain_ci": [
+              -0.06744710402363895,
+              -0.015703408615916827
+            ],
+            "r2_vs_persistence": -1.3523799855322776,
+            "growth_gain": -0.02241395125504834,
+            "growth_ci": [
+              -0.03985163674631668,
+              -0.007857296179880294
+            ]
+          },
+          "lad": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.0752388685511601,
+            "rmse": 0.10280407746489476,
+            "rho": 0.6838056680161944,
+            "r2_n": 39,
+            "r2_vs_median": 0.8551854490771713,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.0015598971056092952,
+            "gain_ci": [
+              -0.010597172262777116,
+              0.007425134358366196
+            ],
+            "r2_vs_persistence": -0.05708442717994022,
+            "growth_gain": 0.006138650976225338,
+            "growth_ci": [
+              -0.010713135600330133,
+              0.028829564583358076
+            ]
+          },
+          "huber": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.07581200394931532,
+            "rmse": 0.10304230741174827,
+            "rho": 0.6817813765182187,
+            "r2_n": 39,
+            "r2_vs_median": 0.8545135081109768,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.0021330325037645223,
+            "gain_ci": [
+              -0.011718806222722651,
+              0.007521718879084401
+            ],
+            "r2_vs_persistence": -0.06198930950579773,
+            "growth_gain": 0.0028005210015238755,
+            "growth_ci": [
+              -0.011481533430361198,
+              0.021257652867290235
+            ]
+          },
+          "winsor": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.08923839968473779,
+            "rmse": 0.1162259245826139,
+            "rho": 0.6771255060728746,
+            "r2_n": 39,
+            "r2_vs_median": 0.8149037838030235,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.015559428239186998,
+            "gain_ci": [
+              -0.03368954455714276,
+              0.0032447824925183693
+            ],
+            "r2_vs_persistence": -0.35112339488607835,
+            "growth_gain": -0.005128496002178978,
+            "growth_ci": [
+              -0.012501579170050228,
+              0.0023791588913605077
+            ]
+          },
+          "ols_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.09148760682518677,
+            "rmse": 0.1195975654061676,
+            "rho": 0.7101214574898785,
+            "r2_n": 39,
+            "r2_vs_median": 0.8040089681200976,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.017808635379635968,
+            "gain_ci": [
+              -0.03584624266514571,
+              -0.00015631645898225223
+            ],
+            "r2_vs_persistence": -0.4306509003889889
+          },
+          "lad_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.08137751952738545,
+            "rmse": 0.11835823290598389,
+            "rho": 0.7101214574898785,
+            "r2_n": 39,
+            "r2_vs_median": 0.8080498453137333,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.007698548081834635,
+            "gain_ci": [
+              -0.023182510521099518,
+              0.0030237619742849472
+            ],
+            "r2_vs_persistence": -0.4011542211787962
+          },
+          "huber_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.07861252495083922,
+            "rmse": 0.11141780144588333,
+            "rho": 0.7101214574898785,
+            "r2_n": 39,
+            "r2_vs_median": 0.8299014190954503,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.004933553505288398,
+            "gain_ci": [
+              -0.015049111205117382,
+              0.001092889286596609
+            ],
+            "r2_vs_persistence": -0.24164705696892375
+          },
+          "winsor_cash": {
+            "n": 39,
+            "issuers": 39,
+            "mae": 0.08410990368255883,
+            "rmse": 0.10730005622083255,
+            "rho": 0.7101214574898785,
+            "r2_n": 39,
+            "r2_vs_median": 0.8422419895841673,
+            "persistence_pair_n": 39,
+            "mae_gain": -0.010430932237008021,
+            "gain_ci": [
+              -0.022359052762695647,
+              0.002237933377859436
+            ],
+            "r2_vs_persistence": -0.15156615830915654
+          }
+        }
+      },
+      "2017": {
+        "selected": 150,
+        "labels": 46,
+        "common_forecasts": 50,
+        "matched": 30,
+        "models": {
+          "median": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.13860616646287646,
+            "rmse": 0.23738450689089446,
+            "rho": null,
+            "r2_n": 30,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.06180315722736352,
+            "gain_ci": [
+              -0.12980510796452185,
+              -0.002000822843321543
+            ],
+            "r2_vs_persistence": -0.7419511202402342
+          },
+          "persistence": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.07680300923551298,
+            "rmse": 0.1798599170307561,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.42593107901782623,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.14317815589692826,
+            "rmse": 0.24285060092191008,
+            "rho": 0.6453837597330366,
+            "r2_n": 30,
+            "r2_vs_median": -0.04658287220474944,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.06637514666141532,
+            "gain_ci": [
+              -0.10036790725162019,
+              -0.03408624344888347
+            ],
+            "r2_vs_persistence": -0.8230962066613052
+          },
+          "ols": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.14317815589692826,
+            "rmse": 0.24285060092191008,
+            "rho": 0.6453837597330366,
+            "r2_n": 30,
+            "r2_vs_median": -0.04658287220474944,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.06637514666141532,
+            "gain_ci": [
+              -0.10036790725162019,
+              -0.03408624344888347
+            ],
+            "r2_vs_persistence": -0.8230962066613052,
+            "growth_gain": 0.021888886432517803,
+            "growth_ci": [
+              -0.011229781021450499,
+              0.05517397882793381
+            ]
+          },
+          "lad": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06733218912147183,
+            "rmse": 0.1422865211360941,
+            "rho": 0.6484983314794216,
+            "r2_n": 30,
+            "r2_vs_median": 0.6407284890925928,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.00947082011404113,
+            "gain_ci": [
+              -0.0012085360217885617,
+              0.025600457361622777
+            ],
+            "r2_vs_persistence": 0.37416658910444067,
+            "growth_gain": 0.001970184956142126,
+            "growth_ci": [
+              -0.003971825373844797,
+              0.010739677156405092
+            ]
+          },
+          "huber": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06823572522006846,
+            "rmse": 0.1419639232901265,
+            "rho": 0.6484983314794216,
+            "r2_n": 30,
+            "r2_vs_median": 0.6423557525571422,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.008567284015444536,
+            "gain_ci": [
+              -0.0022843953491459117,
+              0.024908338931939084
+            ],
+            "r2_vs_persistence": 0.37700120251943814,
+            "growth_gain": 0.0012475564684079404,
+            "growth_ci": [
+              -0.003717232837125625,
+              0.008073975249328699
+            ]
+          },
+          "winsor": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.09031197737698643,
+            "rmse": 0.14497643728070733,
+            "rho": 0.6453837597330366,
+            "r2_n": 30,
+            "r2_vs_median": 0.6270160841973891,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.01350896814147346,
+            "gain_ci": [
+              -0.03091840502931433,
+              0.010161606542635006
+            ],
+            "r2_vs_persistence": 0.3502802500360529,
+            "growth_gain": -0.006417088187029256,
+            "growth_ci": [
+              -0.011516122721445692,
+              -0.00047715212622757115
+            ]
+          },
+          "ols_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.1650670423294461,
+            "rmse": 0.26724483292358425,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": -0.26740055283479913,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.0882640330939331,
+            "gain_ci": [
+              -0.14010552848546426,
+              -0.044043376115859914
+            ],
+            "r2_vs_persistence": -1.2077498128036703
+          },
+          "lad_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06930237407761398,
+            "rmse": 0.14542564199620422,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.6247011466114081,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.007500635157899004,
+            "gain_ci": [
+              -0.006167817759674384,
+              0.024407516136369725
+            ],
+            "r2_vs_persistence": 0.34624774191486685
+          },
+          "huber_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.06948328168847637,
+            "rmse": 0.14409139013001443,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.6315561424450793,
+            "persistence_pair_n": 30,
+            "mae_gain": 0.007319727547036595,
+            "gain_ci": [
+              -0.005709220703988851,
+              0.024097641930959215
+            ],
+            "r2_vs_persistence": 0.3581888095865726
+          },
+          "winsor_cash": {
+            "n": 30,
+            "issuers": 30,
+            "mae": 0.08389488918995716,
+            "rmse": 0.13922725573301042,
+            "rho": 0.6511679644048943,
+            "r2_n": 30,
+            "r2_vs_median": 0.6560116106339464,
+            "persistence_pair_n": 30,
+            "mae_gain": -0.007091879954444203,
+            "gain_ci": [
+              -0.023137653464022315,
+              0.016813620504955013
+            ],
+            "r2_vs_persistence": 0.40078903979416913
+          }
+        }
+      },
+      "2018": {
+        "selected": 150,
+        "labels": 86,
+        "common_forecasts": 83,
+        "matched": 59,
+        "models": {
+          "median": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.3898592517592383,
+            "rmse": 8.648314336544026,
+            "rho": null,
+            "r2_n": 59,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.4070064554877683,
+            "gain_ci": [
+              -0.20619280003324186,
+              1.559367258396067
+            ],
+            "r2_vs_persistence": 0.5435942528710849
+          },
+          "persistence": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.796865707247006,
+            "rmse": 12.801354196724203,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": -1.1910328831103492,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 2.3105553859459302,
+            "rmse": 6.899650446802411,
+            "rho": 0.20958503798947986,
+            "r2_n": 59,
+            "r2_vs_median": 0.3635104978820045,
+            "persistence_pair_n": 59,
+            "mae_gain": -0.5136896786989243,
+            "gain_ci": [
+              -1.5324812461301143,
+              1.2788937227949384
+            ],
+            "r2_vs_persistence": 0.709502533246125
+          },
+          "ols": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.2606252065016375,
+            "rmse": 7.135270079088355,
+            "rho": 0.6846288720046757,
+            "r2_n": 59,
+            "r2_vs_median": 0.3192966310419021,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.536240500745369,
+            "gain_ci": [
+              -0.3043990959905598,
+              2.105951823873116
+            ],
+            "r2_vs_persistence": 0.6893230703175097,
+            "growth_gain": -0.03732457739880373,
+            "growth_ci": [
+              -0.10931113906340058,
+              0.04153233289930101
+            ]
+          },
+          "lad": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1491791790069568,
+            "rmse": 7.80491461658009,
+            "rho": 0.7762127410870837,
+            "r2_n": 59,
+            "r2_vs_median": 0.18553321099615783,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6476865282400495,
+            "gain_ci": [
+              -0.013659320911200874,
+              1.9566942103812668
+            ],
+            "r2_vs_persistence": 0.6282726766530129,
+            "growth_gain": 0.0009988370298554966,
+            "growth_ci": [
+              -0.013958368056589182,
+              0.01592600629468419
+            ]
+          },
+          "huber": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1496599593134067,
+            "rmse": 7.8198482902162985,
+            "rho": 0.7690239625949737,
+            "r2_n": 59,
+            "r2_vs_median": 0.18241347991851398,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6472057479336,
+            "gain_ci": [
+              -0.011976905299110992,
+              1.952033098522939
+            ],
+            "r2_vs_persistence": 0.6268488134596795,
+            "growth_gain": 0.0012468108502971056,
+            "growth_ci": [
+              -0.012884224571509638,
+              0.015445368452559031
+            ]
+          },
+          "winsor": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1643303080366614,
+            "rmse": 7.906674333802813,
+            "rho": 0.7927527761542958,
+            "r2_n": 59,
+            "r2_vs_median": 0.1641568848386623,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6325353992103449,
+            "gain_ci": [
+              -0.0169745462008028,
+              1.9169284305270018
+            ],
+            "r2_vs_persistence": 0.6185163985422297,
+            "growth_gain": -0.003918970693894203,
+            "growth_ci": [
+              -0.015877286135608175,
+              0.009216165506100315
+            ]
+          },
+          "ols_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.2233006291028339,
+            "rmse": 7.060579599645985,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.3334729575216765,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.5735650781441728,
+            "gain_ci": [
+              -0.27269795313822254,
+              2.1419844279215967
+            ],
+            "r2_vs_persistence": 0.6957932271960545
+          },
+          "lad_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1501780160368125,
+            "rmse": 7.772592213839222,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.19226512648030736,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6466876912101939,
+            "gain_ci": [
+              -0.018184423447780592,
+              1.9646014996547252
+            ],
+            "r2_vs_persistence": 0.6313451615691649
+          },
+          "huber_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1509067701637035,
+            "rmse": 7.790268222892552,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.18858713511371272,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6459589370833029,
+            "gain_ci": [
+              -0.0145635881517594,
+              1.9580441069827075
+            ],
+            "r2_vs_persistence": 0.6296665051715605
+          },
+          "winsor_cash": {
+            "n": 59,
+            "issuers": 59,
+            "mae": 1.1604113373427671,
+            "rmse": 7.907336338159517,
+            "rho": 0.7497369959088255,
+            "r2_n": 59,
+            "r2_vs_median": 0.1640169132336916,
+            "persistence_pair_n": 59,
+            "mae_gain": 0.6364543699042392,
+            "gain_ci": [
+              -0.007310182212431329,
+              1.9164123332800413
+            ],
+            "r2_vs_persistence": 0.6184525146972863
+          }
+        }
+      },
+      "2019": {
+        "selected": 150,
+        "labels": 62,
+        "common_forecasts": 108,
+        "matched": 42,
+        "models": {
+          "median": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.36822346076551565,
+            "rmse": 0.654693748106014,
+            "rho": null,
+            "r2_n": 42,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.18035496088759467,
+            "gain_ci": [
+              -0.33330879297259347,
+              -0.05235537462231183
+            ],
+            "r2_vs_persistence": -2.967918488148044
+          },
+          "persistence": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.1878684998779209,
+            "rmse": 0.32866754643022034,
+            "rho": 0.8536585365853658,
+            "r2_n": 42,
+            "r2_vs_median": 0.7479786938701121,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 1.5508847439650049,
+            "rmse": 1.9283113470519837,
+            "rho": 0.012397698727817843,
+            "r2_n": 42,
+            "r2_vs_median": -7.675168645810098,
+            "persistence_pair_n": 42,
+            "mae_gain": -1.363016244087084,
+            "gain_ci": [
+              -1.679966511155826,
+              -1.0802521610557665
+            ],
+            "r2_vs_persistence": -33.42236205751212
+          },
+          "ols": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.5340334209213958,
+            "rmse": 0.9399147804494792,
+            "rho": 0.4703832752613241,
+            "r2_n": 42,
+            "r2_vs_median": -1.061107153979112,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.3461649210434748,
+            "gain_ci": [
+              -0.5293257102938581,
+              -0.1810094459578282
+            ],
+            "r2_vs_persistence": -7.1783051823279145,
+            "growth_gain": -0.11341286806210557,
+            "growth_ci": [
+              -0.26322876094289205,
+              0.046645700011233394
+            ]
+          },
+          "lad": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21182187207108363,
+            "rmse": 0.37581257973239157,
+            "rho": 0.7763552386354429,
+            "r2_n": 42,
+            "r2_vs_median": 0.6704917905184822,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.023953372193162764,
+            "gain_ci": [
+              -0.046849535052618047,
+              -0.0016267521347562504
+            ],
+            "r2_vs_persistence": -0.30746171639827313,
+            "growth_gain": -0.0272904922037051,
+            "growth_ci": [
+              -0.04531015677309125,
+              -0.010556519738436144
+            ]
+          },
+          "huber": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21566174226796084,
+            "rmse": 0.3810100343636535,
+            "rho": 0.7288712422007942,
+            "r2_n": 42,
+            "r2_vs_median": 0.6613146280557252,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.027793242390039927,
+            "gain_ci": [
+              -0.053126300255264935,
+              -0.0024709864131676044
+            ],
+            "r2_vs_persistence": -0.34387594900298457,
+            "growth_gain": -0.03177239740671013,
+            "growth_ci": [
+              -0.05316465178191201,
+              -0.012116611939161965
+            ]
+          },
+          "winsor": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.20396400855368904,
+            "rmse": 0.35514318216651436,
+            "rho": 0.7915890122356374,
+            "r2_n": 42,
+            "r2_vs_median": 0.7057404435018821,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.01609550867576815,
+            "gain_ci": [
+              -0.034717145582763356,
+              0.002426955893974487
+            ],
+            "r2_vs_persistence": -0.16759793454312577,
+            "growth_gain": -0.021845055613263217,
+            "growth_ci": [
+              -0.03856603867079992,
+              -0.0069528542684448875
+            ]
+          },
+          "ols_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.4206205528592902,
+            "rmse": 0.802399217139286,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": -0.5021199189872814,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.2327520529813692,
+            "gain_ci": [
+              -0.3940540127574127,
+              -0.10457493062527647
+            ],
+            "r2_vs_persistence": -4.9602893979650755
+          },
+          "lad_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18453137986737855,
+            "rmse": 0.3350283788274324,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7381293632430532,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003337120010542341,
+            "gain_ci": [
+              -0.010421618055913571,
+              0.018426279078767004
+            ],
+            "r2_vs_persistence": -0.03908134109098982
+          },
+          "huber_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18388934486125072,
+            "rmse": 0.33697722852821915,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7350739155296067,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003979155016670198,
+            "gain_ci": [
+              -0.012399403659252307,
+              0.021524245635045
+            ],
+            "r2_vs_persistence": -0.051205108562744295
+          },
+          "winsor_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18211895294042588,
+            "rmse": 0.3211331322217298,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7594009860531038,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.005749546937495065,
+            "gain_ci": [
+              -0.0028755015660742417,
+              0.017644959697206506
+            ],
+            "r2_vs_persistence": 0.04532272432992146
+          }
+        }
+      },
+      "development": {
+        "selected": 750,
+        "labels": 312,
+        "common_forecasts": 194,
+        "matched": 128,
+        "models": {
+          "median": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.717136117197385,
+            "rmse": 5.87456374933166,
+            "rho": -0.19405929737462202,
+            "r2_n": 128,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.15155643663867147,
+            "gain_ci": [
+              -0.1364296150423988,
+              0.6969378268921858
+            ],
+            "r2_vs_persistence": 0.5431892985506233
+          },
+          "persistence": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.8686925538360565,
+            "rmse": 8.691755205505968,
+            "rho": 0.7094739974363669,
+            "r2_n": 128,
+            "r2_vs_median": -1.189090572587689,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 1.1332833844753665,
+            "rmse": 4.686576520402454,
+            "rho": 0.33487456509796737,
+            "r2_n": 128,
+            "r2_vs_median": 0.36355602027999623,
+            "persistence_pair_n": 128,
+            "mae_gain": -0.26459083063931,
+            "gain_ci": [
+              -0.7622289293349517,
+              0.5829933425352503
+            ],
+            "r2_vs_persistence": 0.7092655791908722
+          },
+          "ols": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.6493311923877626,
+            "rmse": 4.8464703648297185,
+            "rho": 0.6636948361106024,
+            "r2_n": 128,
+            "r2_vs_median": 0.31938756288488446,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.21936136144829388,
+            "gain_ci": [
+              -0.17224613785349496,
+              0.9475218478793821
+            ],
+            "r2_vs_persistence": 0.6890889551862742,
+            "growth_gain": -0.018903340410162277,
+            "growth_ci": [
+              -0.05418008931630294,
+              0.019196775208531185
+            ]
+          },
+          "lad": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.5684051024105456,
+            "rmse": 5.299693667615765,
+            "rho": 0.7161749221754258,
+            "r2_n": 128,
+            "r2_vs_median": 0.18613889729030353,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.30028745142551083,
+            "gain_ci": [
+              -0.005669398139911144,
+              0.9230432528785093
+            ],
+            "r2_vs_persistence": 0.6282195387888203,
+            "growth_gain": 0.0027925337618634866,
+            "growth_ci": [
+              -0.006359722638615408,
+              0.012157064540285504
+            ]
+          },
+          "huber": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.5690131055477838,
+            "rmse": 5.309830441966047,
+            "rho": 0.7141892510529206,
+            "r2_n": 128,
+            "r2_vs_median": 0.1830225601113098,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.2996794482882727,
+            "gain_ci": [
+              -0.005344320327199995,
+              0.9212902354214639
+            ],
+            "r2_vs_persistence": 0.6267959626161315,
+            "growth_gain": 0.0017203816662437392,
+            "growth_ci": [
+              -0.006503742498809931,
+              0.010148787232337005
+            ]
+          },
+          "winsor": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.5850401959623233,
+            "rmse": 5.368871373340934,
+            "rho": 0.720712781541842,
+            "r2_n": 128,
+            "r2_vs_median": 0.16475332278225363,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.28365235787373316,
+            "gain_ci": [
+              -0.0172475464135906,
+              0.8925144096100469
+            ],
+            "r2_vs_persistence": 0.6184503794969001,
+            "growth_gain": -0.0048729942237157485,
+            "growth_ci": [
+              -0.010844216573728699,
+              0.0016320012780553705
+            ]
+          },
+          "ols_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.6304278519776004,
+            "rmse": 4.795795445494589,
+            "rho": 0.6820408350119026,
+            "r2_n": 128,
+            "r2_vs_median": 0.33354618280741144,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.23826470185845616,
+            "gain_ci": [
+              -0.15731002152333082,
+              0.9747996417196247
+            ],
+            "r2_vs_persistence": 0.695556764284639
+          },
+          "lad_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.5711976361724093,
+            "rmse": 5.277871693401021,
+            "rho": 0.708489745467863,
+            "r2_n": 128,
+            "r2_vs_median": 0.19282739393952475,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.2974949176636474,
+            "gain_ci": [
+              -0.010546379447261523,
+              0.9232449977233185
+            ],
+            "r2_vs_persistence": 0.6312749156347928
+          },
+          "huber_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.5707334872140276,
+            "rmse": 5.289815888429749,
+            "rho": 0.7097028932429957,
+            "r2_n": 128,
+            "r2_vs_median": 0.1891698832039046,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.29795906662202903,
+            "gain_ci": [
+              -0.007973753035412182,
+              0.9215456675536353
+            ],
+            "r2_vs_persistence": 0.6296041255900955
+          },
+          "winsor_cash": {
+            "n": 128,
+            "issuers": 123,
+            "mae": 0.5801672017386076,
+            "rmse": 5.3692284824356715,
+            "rho": 0.7025384544955136,
+            "r2_n": 128,
+            "r2_vs_median": 0.1646422066523049,
+            "persistence_pair_n": 128,
+            "mae_gain": 0.28852535209744895,
+            "gain_ci": [
+              -0.010153040291544159,
+              0.897627130429566
+            ],
+            "r2_vs_persistence": 0.6183996204596358
+          }
+        }
+      },
+      "exploratory_2019": {
+        "selected": 150,
+        "labels": 62,
+        "common_forecasts": 108,
+        "matched": 42,
+        "models": {
+          "median": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.36822346076551565,
+            "rmse": 0.654693748106014,
+            "rho": null,
+            "r2_n": 42,
+            "r2_vs_median": 0.0,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.18035496088759467,
+            "gain_ci": [
+              -0.33330879297259347,
+              -0.05235537462231183
+            ],
+            "r2_vs_persistence": -2.967918488148044
+          },
+          "persistence": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.1878684998779209,
+            "rmse": 0.32866754643022034,
+            "rho": 0.8536585365853658,
+            "r2_n": 42,
+            "r2_vs_median": 0.7479786938701121,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.0,
+            "gain_ci": [
+              0.0,
+              0.0
+            ],
+            "r2_vs_persistence": 0.0
+          },
+          "growth_cfo": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 1.5508847439650049,
+            "rmse": 1.9283113470519837,
+            "rho": 0.012397698727817843,
+            "r2_n": 42,
+            "r2_vs_median": -7.675168645810098,
+            "persistence_pair_n": 42,
+            "mae_gain": -1.363016244087084,
+            "gain_ci": [
+              -1.679966511155826,
+              -1.0802521610557665
+            ],
+            "r2_vs_persistence": -33.42236205751212
+          },
+          "ols": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.5340334209213958,
+            "rmse": 0.9399147804494792,
+            "rho": 0.4703832752613241,
+            "r2_n": 42,
+            "r2_vs_median": -1.061107153979112,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.3461649210434748,
+            "gain_ci": [
+              -0.5293257102938581,
+              -0.1810094459578282
+            ],
+            "r2_vs_persistence": -7.1783051823279145,
+            "growth_gain": -0.11341286806210557,
+            "growth_ci": [
+              -0.26322876094289205,
+              0.046645700011233394
+            ]
+          },
+          "lad": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21182187207108363,
+            "rmse": 0.37581257973239157,
+            "rho": 0.7763552386354429,
+            "r2_n": 42,
+            "r2_vs_median": 0.6704917905184822,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.023953372193162764,
+            "gain_ci": [
+              -0.046849535052618047,
+              -0.0016267521347562504
+            ],
+            "r2_vs_persistence": -0.30746171639827313,
+            "growth_gain": -0.0272904922037051,
+            "growth_ci": [
+              -0.04531015677309125,
+              -0.010556519738436144
+            ]
+          },
+          "huber": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.21566174226796084,
+            "rmse": 0.3810100343636535,
+            "rho": 0.7288712422007942,
+            "r2_n": 42,
+            "r2_vs_median": 0.6613146280557252,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.027793242390039927,
+            "gain_ci": [
+              -0.053126300255264935,
+              -0.0024709864131676044
+            ],
+            "r2_vs_persistence": -0.34387594900298457,
+            "growth_gain": -0.03177239740671013,
+            "growth_ci": [
+              -0.05316465178191201,
+              -0.012116611939161965
+            ]
+          },
+          "winsor": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.20396400855368904,
+            "rmse": 0.35514318216651436,
+            "rho": 0.7915890122356374,
+            "r2_n": 42,
+            "r2_vs_median": 0.7057404435018821,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.01609550867576815,
+            "gain_ci": [
+              -0.034717145582763356,
+              0.002426955893974487
+            ],
+            "r2_vs_persistence": -0.16759793454312577,
+            "growth_gain": -0.021845055613263217,
+            "growth_ci": [
+              -0.03856603867079992,
+              -0.0069528542684448875
+            ]
+          },
+          "ols_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.4206205528592902,
+            "rmse": 0.802399217139286,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": -0.5021199189872814,
+            "persistence_pair_n": 42,
+            "mae_gain": -0.2327520529813692,
+            "gain_ci": [
+              -0.3940540127574127,
+              -0.10457493062527647
+            ],
+            "r2_vs_persistence": -4.9602893979650755
+          },
+          "lad_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18453137986737855,
+            "rmse": 0.3350283788274324,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7381293632430532,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003337120010542341,
+            "gain_ci": [
+              -0.010421618055913571,
+              0.018426279078767004
+            ],
+            "r2_vs_persistence": -0.03908134109098982
+          },
+          "huber_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18388934486125072,
+            "rmse": 0.33697722852821915,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7350739155296067,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.003979155016670198,
+            "gain_ci": [
+              -0.012399403659252307,
+              0.021524245635045
+            ],
+            "r2_vs_persistence": -0.051205108562744295
+          },
+          "winsor_cash": {
+            "n": 42,
+            "issuers": 42,
+            "mae": 0.18211895294042588,
+            "rmse": 0.3211331322217298,
+            "rho": 0.8518293431083336,
+            "r2_n": 42,
+            "r2_vs_median": 0.7594009860531038,
+            "persistence_pair_n": 42,
+            "mae_gain": 0.005749546937495065,
+            "gain_ci": [
+              -0.0028755015660742417,
+              0.017644959697206506
+            ],
+            "r2_vs_persistence": 0.04532272432992146
+          }
+        }
+      }
+    }
+  }
+}

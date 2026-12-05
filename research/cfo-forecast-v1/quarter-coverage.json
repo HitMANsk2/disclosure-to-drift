@@ -1,0 +1,69 @@
+{
+  "2014": {
+    "observed": 327,
+    "incomparable reporting scope for first-reported flow": 206,
+    "incomparable fiscal period or registrant": 22,
+    "incomparable fiscal period or registrant for prior YTD": 6,
+    "incomparable reporting scope for first-reported flow for prior YTD": 5,
+    "missing original filing": 14,
+    "incomparable: earlier unlinked periodic filing in EDGAR index": 2,
+    "missing first-reported flow": 8,
+    "Form 15 and no subsequent periodic filing through 2015Q3": 8,
+    "missing first-reported flow for prior YTD": 1,
+    "missing original filing for prior YTD": 1
+  },
+  "2015": {
+    "incomparable reporting scope for first-reported flow": 283,
+    "incomparable reporting scope for first-reported flow for prior YTD": 8,
+    "missing original filing": 18,
+    "Form 15 and no subsequent periodic filing through 2016Q3": 21,
+    "observed": 259,
+    "incomparable fiscal period or registrant": 9,
+    "incomparable fiscal period or registrant for prior YTD": 1,
+    "missing first-reported flow for prior YTD": 1
+  },
+  "2016": {
+    "incomparable reporting scope for first-reported flow": 260,
+    "observed": 268,
+    "missing original filing": 19,
+    "incomparable fiscal period or registrant": 20,
+    "Form 15 and no subsequent periodic filing through 2017Q3": 18,
+    "incomparable reporting scope for first-reported flow for prior YTD": 12,
+    "missing first-reported flow": 2,
+    "incomparable fiscal period or registrant for prior YTD": 1
+  },
+  "2017": {
+    "missing first-reported flow": 3,
+    "observed": 306,
+    "incomparable fiscal period or registrant": 29,
+    "incomparable fiscal period or registrant for prior YTD": 11,
+    "incomparable reporting scope for first-reported flow for prior YTD": 41,
+    "incomparable reporting scope for first-reported flow": 165,
+    "missing original filing": 25,
+    "Form 15 and no subsequent periodic filing through 2018Q3": 13,
+    "switch to investment-company filings": 4,
+    "missing original filing for prior YTD": 2,
+    "incomparable: earlier unlinked periodic filing in EDGAR index for prior YTD": 1
+  },
+  "2018": {
+    "incomparable reporting scope for first-reported flow for prior YTD": 28,
+    "observed": 468,
+    "incomparable fiscal period or registrant": 41,
+    "Form 15 and no subsequent periodic filing through 2019Q3": 24,
+    "incomparable reporting scope for first-reported flow": 15,
+    "missing original filing": 12,
+    "incomparable fiscal period or registrant for prior YTD": 10,
+    "missing first-reported flow": 1,
+    "missing first-reported flow for prior YTD": 1
+  },
+  "2019": {
+    "incomparable fiscal period or registrant": 273,
+    "observed": 290,
+    "Form 15 and no subsequent periodic filing through 2020Q3": 24,
+    "incomparable fiscal period or registrant for prior YTD": 2,
+    "incomparable reporting scope for first-reported flow": 4,
+    "missing original filing": 5,
+    "missing first-reported flow": 1,
+    "incomparable reporting scope for first-reported flow for prior YTD": 1
+  }
+}

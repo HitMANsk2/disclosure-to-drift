@@ -1,0 +1,5 @@
+# Measurement correction recorded before V2 fitting
+
+RMG's original annual balance sheet and cash-flow statement and first subsequent Q1 cash-flow statement display thousands of dollars. The corresponding SEC bulk facts carry the displayed numbers with a USD unit. Convert the two anchor asset balances, anchor CFO and first Q1 CFO operand to dollars. Later operands in the same forward window are already dollars. Closing assets and the forward sum consequently change. The three model predictors are ratios and are invariant to the anchor's common unit multiplier. Retain the V1 availability dates. Apply the corrected label to training only once the four-quarter label matures. Keep OLB and Merilus/Zendex unchanged.
+
+Report the prespecified comparison on untouched checkpointed evaluation targets and a separate accounting-correct comparison on the same rows with only RMG's measurement repaired. Retain unaltered V1 OLS forecasts alongside refitted OLS. Both scorecards use the published benchmark forecasts. No trimming, winsorization or deletion of evaluation targets. Run the prespecified influence refits on both original and corrected training labels.

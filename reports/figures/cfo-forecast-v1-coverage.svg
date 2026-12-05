@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 355" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>How many forecasts could be evaluated?</title>
+  <desc>Each vintage selected 150 issuers. The paired sample requires both forecasts and a label.</desc>
+  <rect x="0" y="0" width="840" height="355" fill="#ffffff" />
+  <text x="28" y="44" fill="#122638" font-size="25" font-weight="bold">How many forecasts could be evaluated?</text>
+  <text x="28" y="73" fill="#122638" font-size="15">Each vintage selected 150 issuers. The paired sample requires both forecasts and a label.</text>
+  <rect x="264" y="95" width="12" height="8" fill="#246a70" />
+  <text x="282" y="104" fill="#122638" font-size="13">Four-quarter CFO / assets</text>
+  <rect x="506" y="95" width="12" height="8" fill="#aa592e" />
+  <text x="525" y="104" fill="#122638" font-size="13">Growth + CFO versus persistence</text>
+  <text x="26" y="135" fill="#122638" font-size="14">2014</text>
+  <rect x="115" y="123" width="540" height="10" fill="#ebeef0" />
+  <rect x="115" y="123" width="259.2" height="10" fill="#246a70" />
+  <rect x="115" y="134" width="0.0" height="7" fill="#aa592e" />
+  <text x="675" y="135" fill="#122638" font-size="13">72 labeled · 0 paired</text>
+  <text x="26" y="171" fill="#122638" font-size="14">2015</text>
+  <rect x="115" y="159" width="540" height="10" fill="#ebeef0" />
+  <rect x="115" y="159" width="187.2" height="10" fill="#246a70" />
+  <rect x="115" y="170" width="0.0" height="7" fill="#aa592e" />
+  <text x="675" y="171" fill="#122638" font-size="13">52 labeled · 0 paired</text>
+  <text x="26" y="207" fill="#122638" font-size="14">2016</text>
+  <rect x="115" y="195" width="540" height="10" fill="#ebeef0" />
+  <rect x="115" y="195" width="201.6" height="10" fill="#246a70" />
+  <rect x="115" y="206" width="140.4" height="7" fill="#aa592e" />
+  <text x="675" y="207" fill="#122638" font-size="13">56 labeled · 39 paired</text>
+  <text x="26" y="243" fill="#122638" font-size="14">2017</text>
+  <rect x="115" y="231" width="540" height="10" fill="#ebeef0" />
+  <rect x="115" y="231" width="165.6" height="10" fill="#246a70" />
+  <rect x="115" y="242" width="108.0" height="7" fill="#aa592e" />
+  <text x="675" y="243" fill="#122638" font-size="13">46 labeled · 30 paired</text>
+  <text x="26" y="279" fill="#122638" font-size="14">2018</text>
+  <rect x="115" y="267" width="540" height="10" fill="#ebeef0" />
+  <rect x="115" y="267" width="309.6" height="10" fill="#246a70" />
+  <rect x="115" y="278" width="212.4" height="7" fill="#aa592e" />
+  <text x="675" y="279" fill="#122638" font-size="13">86 labeled · 59 paired</text>
+  <text x="26" y="315" fill="#122638" font-size="14">2019</text>
+  <rect x="115" y="303" width="540" height="10" fill="#ebeef0" />
+  <rect x="115" y="303" width="223.2" height="10" fill="#246a70" />
+  <rect x="115" y="314" width="151.2" height="7" fill="#aa592e" />
+  <text x="675" y="315" fill="#122638" font-size="13">62 labeled · 42 paired</text>
+</svg>

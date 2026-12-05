@@ -1,0 +1,510 @@
+[
+  {
+    "cik": "0000352915",
+    "issuer": "UNIVERSAL HEALTH SERVICES INC",
+    "formation": "2019-03-31",
+    "financials": {
+      "cash_usd": 105220000.0,
+      "debt_usd": null,
+      "net_debt_usd": null,
+      "debt_to_assets": null,
+      "cash_conversion": 1.6805634410057615,
+      "cash_conversion_reason": null,
+      "capital_intensity": null,
+      "revenue_cagr_2y": 0.05024530095493773,
+      "operating_margins": [
+        0.13120862647843942,
+        0.12297738731482108,
+        0.10910060063433194
+      ],
+      "margin_change_2y": -0.02210802584410748,
+      "annual_revenue_usd": 10772278000.0,
+      "annual_operating_income_usd": 1175262000.0,
+      "cash_to_annual_burn": null,
+      "positive_earnings": true,
+      "positive_cfo": true,
+      "evidence": {
+        "accession": "0001564590-19-004919",
+        "filing": "https://www.sec.gov/Archives/edgar/data/352915/000156459019004919/0001564590-19-004919-index.htm",
+        "fiscal_ends": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31"
+        ],
+        "revenue_history_usd": [
+          9766210000.0,
+          10409865000.0,
+          10772278000.0
+        ],
+        "op_income_history_usd": [
+          1281411000.0,
+          1280178000.0,
+          1175262000.0
+        ],
+        "debt_current_usd": null,
+        "long_term_noncurrent_usd": 3935187000.0,
+        "average_assets_usd": 11013654000.0
+      }
+    },
+    "valuation": {
+      "cfo_yield": null,
+      "fcf_yield": null,
+      "earnings_yield": null,
+      "ev_ebit": null,
+      "peer_equity_usd": null,
+      "ev_sales": null,
+      "ev_ebitda": null
+    },
+    "valuation_gaps": {
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot; incomparable: reported purchases net of other flows; other productive outlays: PaymentsToAcquireProductiveAssets",
+      "earnings_yield": "no dated complete common-class market snapshot; missing: no consolidated USD face amount for required period",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "peer_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers",
+      "ev_sales": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A",
+      "ev_ebitda": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A"
+    },
+    "financial_gaps": {
+      "net_debt_usd": "missing comparable debt total/current and noncurrent debt, or cash",
+      "debt_to_assets": "missing complete debt or positive closing assets",
+      "capital_intensity": "missing comparable gross PP&E spending or positive sales"
+    },
+    "dcf": {
+      "base_fcff_usd": null,
+      "scenarios": null,
+      "implied_growth": null,
+      "sensitivity": null,
+      "reason": "missing reconciled enterprise/FCFF bridge or dated scenario assumptions"
+    },
+    "peer_count": 0,
+    "sic": "8062",
+    "sector_peers": {
+      "revenue_cagr_2y": {
+        "n": 5,
+        "median": 0.08921218894134286
+      },
+      "margin_change_2y": {
+        "n": 5,
+        "median": -0.015632547490881745
+      },
+      "capital_intensity": {
+        "n": 3,
+        "median": null
+      },
+      "debt_to_assets": {
+        "n": 1,
+        "median": null
+      },
+      "cash_conversion": {
+        "n": 3,
+        "median": null
+      }
+    }
+  },
+  {
+    "cik": "0000894158",
+    "issuer": "SYNTHETIC BIOLOGICS, INC.",
+    "formation": "2019-03-31",
+    "financials": {
+      "cash_usd": 28918000.0,
+      "debt_usd": null,
+      "net_debt_usd": null,
+      "debt_to_assets": null,
+      "cash_conversion": null,
+      "cash_conversion_reason": "net income must exceed 1% of average assets",
+      "capital_intensity": null,
+      "revenue_cagr_2y": null,
+      "operating_margins": [
+        null,
+        null,
+        null
+      ],
+      "margin_change_2y": null,
+      "annual_revenue_usd": null,
+      "annual_operating_income_usd": -17571000.0,
+      "cash_to_annual_burn": 1.6735922217720933,
+      "positive_earnings": false,
+      "positive_cfo": false,
+      "evidence": {
+        "accession": "0001144204-19-010592",
+        "filing": "https://www.sec.gov/Archives/edgar/data/894158/000114420419010592/0001144204-19-010592-index.htm",
+        "fiscal_ends": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31"
+        ],
+        "revenue_history_usd": null,
+        "op_income_history_usd": [
+          null,
+          -26251000.0,
+          -17571000.0
+        ],
+        "debt_current_usd": null,
+        "long_term_noncurrent_usd": null,
+        "average_assets_usd": 24489500.0
+      }
+    },
+    "valuation": {
+      "cfo_yield": null,
+      "fcf_yield": null,
+      "earnings_yield": null,
+      "ev_ebit": null,
+      "peer_equity_usd": null,
+      "ev_sales": null,
+      "ev_ebitda": null
+    },
+    "valuation_gaps": {
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot",
+      "earnings_yield": "no dated complete common-class market snapshot",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "peer_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers",
+      "ev_sales": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A",
+      "ev_ebitda": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A"
+    },
+    "financial_gaps": {
+      "net_debt_usd": "missing comparable debt total/current and noncurrent debt, or cash",
+      "debt_to_assets": "missing complete debt or positive closing assets",
+      "capital_intensity": "missing comparable gross PP&E spending or positive sales",
+      "revenue_cagr_2y": "three comparable positive annual sales observations required",
+      "margin_change_2y": "comparable operating margins at both endpoints required",
+      "cash_conversion": "net income must exceed 1% of average assets"
+    },
+    "dcf": {
+      "base_fcff_usd": null,
+      "scenarios": null,
+      "implied_growth": null,
+      "sensitivity": null,
+      "reason": "financial sector or positive consolidated CFO and earnings unverified"
+    },
+    "peer_count": 0,
+    "sic": "2834",
+    "sector_peers": {
+      "revenue_cagr_2y": {
+        "n": 14,
+        "median": 0.1336791124475022
+      },
+      "margin_change_2y": {
+        "n": 14,
+        "median": 0.006732589531402586
+      },
+      "capital_intensity": {
+        "n": 18,
+        "median": 0.0354964741723049
+      },
+      "debt_to_assets": {
+        "n": 3,
+        "median": null
+      },
+      "cash_conversion": {
+        "n": 3,
+        "median": null
+      }
+    }
+  },
+  {
+    "cik": "0001178711",
+    "issuer": "PARATEK PHARMACEUTICALS, INC.",
+    "formation": "2019-03-31",
+    "financials": {
+      "cash_usd": 46987000.0,
+      "debt_usd": null,
+      "net_debt_usd": null,
+      "debt_to_assets": null,
+      "cash_conversion": null,
+      "cash_conversion_reason": "unit, reporting scope or bridge mismatch",
+      "capital_intensity": 0.003505287141438336,
+      "revenue_cagr_2y": null,
+      "operating_margins": [
+        null,
+        null,
+        null
+      ],
+      "margin_change_2y": null,
+      "annual_revenue_usd": 17117000.0,
+      "annual_operating_income_usd": -104085000.0,
+      "cash_to_annual_burn": 0.5788073270180711,
+      "positive_earnings": false,
+      "positive_cfo": false,
+      "evidence": {
+        "accession": "0001564590-19-006315",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1178711/000156459019006315/0001564590-19-006315-index.htm",
+        "fiscal_ends": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31"
+        ],
+        "revenue_history_usd": null,
+        "op_income_history_usd": [
+          null,
+          -84580000.0,
+          -104085000.0
+        ],
+        "debt_current_usd": null,
+        "long_term_noncurrent_usd": 228959000.0,
+        "average_assets_usd": 231945000.0
+      }
+    },
+    "valuation": {
+      "cfo_yield": null,
+      "fcf_yield": null,
+      "earnings_yield": null,
+      "ev_ebit": null,
+      "peer_equity_usd": null,
+      "ev_sales": null,
+      "ev_ebitda": null
+    },
+    "valuation_gaps": {
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot",
+      "earnings_yield": "no dated complete common-class market snapshot; missing: no consolidated USD face amount for required period",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "peer_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers",
+      "ev_sales": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A",
+      "ev_ebitda": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A"
+    },
+    "financial_gaps": {
+      "net_debt_usd": "missing comparable debt total/current and noncurrent debt, or cash",
+      "debt_to_assets": "missing complete debt or positive closing assets",
+      "revenue_cagr_2y": "three comparable positive annual sales observations required",
+      "margin_change_2y": "comparable operating margins at both endpoints required",
+      "cash_conversion": "unit, reporting scope or bridge mismatch"
+    },
+    "dcf": {
+      "base_fcff_usd": null,
+      "scenarios": null,
+      "implied_growth": null,
+      "sensitivity": null,
+      "reason": "financial sector or positive consolidated CFO and earnings unverified"
+    },
+    "peer_count": 0,
+    "sic": "2834",
+    "sector_peers": {
+      "revenue_cagr_2y": {
+        "n": 14,
+        "median": 0.1336791124475022
+      },
+      "margin_change_2y": {
+        "n": 14,
+        "median": 0.006732589531402586
+      },
+      "capital_intensity": {
+        "n": 17,
+        "median": 0.03701277432034065
+      },
+      "debt_to_assets": {
+        "n": 3,
+        "median": null
+      },
+      "cash_conversion": {
+        "n": 3,
+        "median": null
+      }
+    }
+  },
+  {
+    "cik": "0000054381",
+    "issuer": "KAMAN CORP",
+    "formation": "2019-03-31",
+    "financials": {
+      "cash_usd": 27711000.0,
+      "debt_usd": null,
+      "net_debt_usd": null,
+      "debt_to_assets": null,
+      "cash_conversion": null,
+      "cash_conversion_reason": "unit, reporting scope or bridge mismatch",
+      "capital_intensity": 0.015927589746324168,
+      "revenue_cagr_2y": 0.01836973305784917,
+      "operating_margins": [
+        0.056832207461280176,
+        0.06153078588123765,
+        0.0442907607608942
+      ],
+      "margin_change_2y": -0.012541446700385976,
+      "annual_revenue_usd": 1875425000.0,
+      "annual_operating_income_usd": 83064000.0,
+      "cash_to_annual_burn": null,
+      "positive_earnings": false,
+      "positive_cfo": true,
+      "evidence": {
+        "accession": "0000054381-19-000009",
+        "filing": "https://www.sec.gov/Archives/edgar/data/54381/000005438119000009/0000054381-19-000009-index.htm",
+        "fiscal_ends": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31"
+        ],
+        "revenue_history_usd": [
+          1808376000.0,
+          1805909000.0,
+          1875425000.0
+        ],
+        "op_income_history_usd": [
+          102774000.0,
+          111119000.0,
+          83064000.0
+        ],
+        "debt_current_usd": null,
+        "long_term_noncurrent_usd": 284256000.0,
+        "average_assets_usd": 1457882500.0
+      }
+    },
+    "valuation": {
+      "cfo_yield": null,
+      "fcf_yield": null,
+      "earnings_yield": null,
+      "ev_ebit": null,
+      "peer_equity_usd": null,
+      "ev_sales": null,
+      "ev_ebitda": null
+    },
+    "valuation_gaps": {
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot",
+      "earnings_yield": "no dated complete common-class market snapshot; missing: no consolidated USD face amount for required period",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "peer_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers",
+      "ev_sales": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A",
+      "ev_ebitda": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A"
+    },
+    "financial_gaps": {
+      "net_debt_usd": "missing comparable debt total/current and noncurrent debt, or cash",
+      "debt_to_assets": "missing complete debt or positive closing assets",
+      "cash_conversion": "unit, reporting scope or bridge mismatch"
+    },
+    "dcf": {
+      "base_fcff_usd": null,
+      "scenarios": null,
+      "implied_growth": null,
+      "sensitivity": null,
+      "reason": "financial sector or positive consolidated CFO and earnings unverified"
+    },
+    "peer_count": 0,
+    "sic": "5080",
+    "sector_peers": {
+      "revenue_cagr_2y": {
+        "n": 3,
+        "median": null
+      },
+      "margin_change_2y": {
+        "n": 2,
+        "median": null
+      },
+      "capital_intensity": {
+        "n": 3,
+        "median": null
+      },
+      "debt_to_assets": {
+        "n": 0,
+        "median": null
+      },
+      "cash_conversion": {
+        "n": 2,
+        "median": null
+      }
+    }
+  },
+  {
+    "cik": "0001463972",
+    "issuer": "VUZIX CORP",
+    "formation": "2019-03-31",
+    "financials": {
+      "cash_usd": 17263643.0,
+      "debt_usd": null,
+      "net_debt_usd": null,
+      "debt_to_assets": null,
+      "cash_conversion": null,
+      "cash_conversion_reason": "unit, reporting scope or bridge mismatch",
+      "capital_intensity": null,
+      "revenue_cagr_2y": 0.9506041358277977,
+      "operating_margins": [
+        -8.712960273162551,
+        -3.495017925140395,
+        -2.7007413055596188
+      ],
+      "margin_change_2y": 6.012218967602932,
+      "annual_revenue_usd": 8094368.0,
+      "annual_operating_income_usd": -21860794.0,
+      "cash_to_annual_burn": 0.7658239471677014,
+      "positive_earnings": false,
+      "positive_cfo": false,
+      "evidence": {
+        "accession": "0001144204-19-014093",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1463972/000114420419014093/0001144204-19-014093-index.htm",
+        "fiscal_ends": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31"
+        ],
+        "revenue_history_usd": [
+          2127378.0,
+          5537753.0,
+          8094368.0
+        ],
+        "op_income_history_usd": [
+          -18535760.0,
+          -19354546.0,
+          -21860794.0
+        ],
+        "debt_current_usd": null,
+        "long_term_noncurrent_usd": null,
+        "average_assets_usd": 30983446.5
+      }
+    },
+    "valuation": {
+      "cfo_yield": null,
+      "fcf_yield": null,
+      "earnings_yield": null,
+      "ev_ebit": null,
+      "peer_equity_usd": null,
+      "ev_sales": null,
+      "ev_ebitda": null
+    },
+    "valuation_gaps": {
+      "cfo_yield": "no dated complete common-class market snapshot",
+      "fcf_yield": "no dated complete common-class market snapshot; incomparable: other productive outlays: PaymentsToAcquireIntangibleAssets, PaymentsToAcquireOtherProductiveAssets, PaymentsToDevelopSoftware",
+      "earnings_yield": "no dated complete common-class market snapshot",
+      "ev_ebit": "unavailable: common-equity cap and verified enterprise/EBIT bridge required",
+      "peer_equity_usd": "requires positive common earnings and five other priced positive-P/E same two-digit SIC peers",
+      "ev_sales": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A",
+      "ev_ebitda": "requires positive verified EV/EBIT bridge and comparable sales or operating D&A"
+    },
+    "financial_gaps": {
+      "net_debt_usd": "missing comparable debt total/current and noncurrent debt, or cash",
+      "debt_to_assets": "missing complete debt or positive closing assets",
+      "capital_intensity": "missing comparable gross PP&E spending or positive sales",
+      "cash_conversion": "unit, reporting scope or bridge mismatch"
+    },
+    "dcf": {
+      "base_fcff_usd": null,
+      "scenarios": null,
+      "implied_growth": null,
+      "sensitivity": null,
+      "reason": "financial sector or positive consolidated CFO and earnings unverified"
+    },
+    "peer_count": 0,
+    "sic": "3663",
+    "sector_peers": {
+      "revenue_cagr_2y": {
+        "n": 6,
+        "median": 0.05243987526398741
+      },
+      "margin_change_2y": {
+        "n": 6,
+        "median": 0.01012094740333052
+      },
+      "capital_intensity": {
+        "n": 5,
+        "median": 0.052726813593836325
+      },
+      "debt_to_assets": {
+        "n": 2,
+        "median": null
+      },
+      "cash_conversion": {
+        "n": 3,
+        "median": null
+      }
+    }
+  }
+]

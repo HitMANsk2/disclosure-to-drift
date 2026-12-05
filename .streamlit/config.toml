@@ -1,0 +1,24 @@
+[server]
+address = "127.0.0.1"
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#167159"
+backgroundColor = "#f7f8f4"
+secondaryBackgroundColor = "#e9eee8"
+textColor = "#1d302d"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#152e2a"
+secondaryBackgroundColor = "#28473d"
+textColor = "#f3f5ec"
+primaryColor = "#a8dfab"
+
+[client]
+toolbarMode = "minimal"

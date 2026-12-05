@@ -1,0 +1,35 @@
+{
+  "formation": "2019-03-31",
+  "session": "2019-03-29",
+  "selected": 150,
+  "calibration": {
+    "issuers": 208,
+    "q10": -0.1321914059430115,
+    "q90": 0.10730172728846242
+  },
+  "fsds_sha256": "49f6f0a00b6f1792d22893a3e261f7a329377048eb826079f1a16c7895b76d9d",
+  "cohort_sha256": "a3e5178a2100ce1f185b1aabe89be143b06279addca432d530155c04252e16cf",
+  "v2_sha256": "b63972d033562e8fef6a9d769005dfec064b19efd0afcdda03fb8f73ccae0e45",
+  "lineage_sha256": "79dccd726f8d63e2a9d1c9b9648e1d04802a505120fb363732719bb1a8cd17df",
+  "market_sha256": null,
+  "coverage": {
+    "cash": 139,
+    "operating_profitability": 135,
+    "revenue_growth": 113,
+    "asset_growth": 146,
+    "earnings_cash_gap": 69,
+    "trade_wc_accruals": 50,
+    "liabilities_to_assets": 112,
+    "cash_stability": 100,
+    "cfo_yield": 0,
+    "fcf_yield": 0,
+    "earnings_yield": 0,
+    "ev_ebit": 0,
+    "capex_usd": 85,
+    "ppe_fcf_usd": 81,
+    "common_income_usd": 24,
+    "market_cap_usd": 0,
+    "scenario_equity_usd": 0
+  },
+  "with_reported_shares": 105
+}

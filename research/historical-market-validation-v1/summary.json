@@ -1,0 +1,43 @@
+{
+  "scope": "Five March 2019 issuers; separate acquisition control",
+  "companies": {
+    "KAMN": {
+      "cik": "0000054381"
+    },
+    "PRTK": {
+      "cik": "0001178711"
+    },
+    "SYN": {
+      "cik": "0000894158"
+    },
+    "UHS": {
+      "cik": "0000352915"
+    },
+    "VUZI": {
+      "cik": "0001463972"
+    }
+  },
+  "fundamental_coverage": {
+    "coverage": {
+      "capex": 85,
+      "capital_intensity": 66,
+      "cash": 134,
+      "conversion_overlay": 35,
+      "conversion_v1": 34,
+      "debt": 13,
+      "net_debt": 12,
+      "sales": 110
+    }
+  },
+  "issuer_caps": 0,
+  "terminal_control": {
+    "cash_entitlement_usd_per_share": 190.0,
+    "effective": "2019-07-09",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/51143/000095014219001515/eh1900893_8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/1087423/000095014219001516/eh1900894_8k-rh.htm",
+      "https://www.sec.gov/Archives/edgar/data/876661/000087666119000723/ruleprovisionnotice.htm"
+    ],
+    "total_return": null
+  }
+}

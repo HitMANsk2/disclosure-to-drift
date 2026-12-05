@@ -1,0 +1,326 @@
+{
+  "2014q1": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2014q1.zip",
+      "retrieved_at": "2026-11-27T23:27:17.884505-05:00",
+      "sha256": "bf55481c6e0088fb45e8efeb2d8de6912a9c3533da918376a24ca5f84144680f"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2014/QTR1/master.zip",
+      "retrieved_at": "2026-11-27T23:27:30.655578-05:00",
+      "sha256": "d5d2004d46ca5b6c24da633c758e9557cc020e8362ed33dff23ded30315dc489"
+    }
+  },
+  "2014q2": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2014q2.zip",
+      "retrieved_at": "2026-11-27T23:27:33.754582-05:00",
+      "sha256": "ab03600231a08369a980a31dde8bb78b6cd49f56d39ab7b90ca5bc0cfd52aa7f"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2014/QTR2/master.zip",
+      "retrieved_at": "2026-11-27T23:27:34.622213-05:00",
+      "sha256": "7c723f7753b284ac83dd65875a56e3bdde3469b1787b92269676d09bfec8556d"
+    }
+  },
+  "2014q3": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2014q3.zip",
+      "retrieved_at": "2026-11-27T23:27:42.412540-05:00",
+      "sha256": "4d10510a2f17a6da8012d83f66bed7fbb434bca2529f7b2a92043c522d2c52b1"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2014/QTR3/master.zip",
+      "retrieved_at": "2026-11-27T23:27:43.357071-05:00",
+      "sha256": "033cbbe2793523f17fa64ecc38fbb15ac932220bad9bad697f5859bb4b3df898"
+    }
+  },
+  "2014q4": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2014q4.zip",
+      "retrieved_at": "2026-11-27T23:27:50.805567-05:00",
+      "sha256": "c82395b7df380a95b30d652784372a5439dea9ed750d89784822bb643cbc4930"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2014/QTR4/master.zip",
+      "retrieved_at": "2026-11-27T23:27:51.435909-05:00",
+      "sha256": "d2b894ef121246e0c0873ce36e8c0c9bead73667428cfe10461bad4b71f5b2d8"
+    }
+  },
+  "2015q1": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2015q1.zip",
+      "retrieved_at": "2026-11-27T23:27:21.789550-05:00",
+      "sha256": "baa9e434480b8299593b781e8156f855e0c4548677329f166f495cbae287e52e"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2015/QTR1/master.zip",
+      "retrieved_at": "2026-11-27T23:28:01.962549-05:00",
+      "sha256": "2192100e742ab78eb9c24e9c00dae80706b461e65d38c7eb367f2d0cdbd5045a"
+    }
+  },
+  "2015q2": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2015q2.zip",
+      "retrieved_at": "2026-11-27T23:28:04.632759-05:00",
+      "sha256": "d3cac325930af6ef145d26fb7e035d7933e900ce174a11adaabb33abd87fbfa1"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2015/QTR2/master.zip",
+      "retrieved_at": "2026-11-27T23:28:06.819656-05:00",
+      "sha256": "c7337a8c3fa39c4603ddfa77b50c1a59c870ef7bce053a1bf475e1ce2363a9a7"
+    }
+  },
+  "2015q3": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2015q3.zip",
+      "retrieved_at": "2026-11-27T23:28:10.018085-05:00",
+      "sha256": "9301fa2e346aa6b3a48a36cafab80d1aab5d7970e60bfd168d53ba852a4deca9"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2015/QTR3/master.zip",
+      "retrieved_at": "2026-11-27T23:28:10.668206-05:00",
+      "sha256": "d2b823c673c8a2607b0c98361cda881c1c8f7de04154e1acb38d286305190b06"
+    }
+  },
+  "2015q4": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2015q4.zip",
+      "retrieved_at": "2026-11-27T23:28:13.829844-05:00",
+      "sha256": "1723b41ef2a1d3ea6595f6052ef229a80e03cd183391ca9e297a894f9e589d83"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2015/QTR4/master.zip",
+      "retrieved_at": "2026-11-27T23:28:14.515340-05:00",
+      "sha256": "400af7789a5df80143105a99546e4ee80ac40b09fe2c6b6376226a9a0c4610a6"
+    }
+  },
+  "2016q1": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2016q1.zip",
+      "retrieved_at": "2026-11-27T23:27:25.282837-05:00",
+      "sha256": "5c89a6badede1b47ab540913c7484795c7fc4c2a4672ac601b34b8c0afe5a698"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2016/QTR1/master.zip",
+      "retrieved_at": "2026-11-27T23:28:15.382348-05:00",
+      "sha256": "e5464ede84d58230e756a5aa4360064ed8ff59fefa89cb1a3f19d68c7ef29d76"
+    }
+  },
+  "2016q2": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2016q2.zip",
+      "retrieved_at": "2026-11-27T23:28:18.861714-05:00",
+      "sha256": "e91daef1f83ab3a6a7a25425f1f09ac6c100be8e42ac7a54e539e1b0c303449c"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2016/QTR2/master.zip",
+      "retrieved_at": "2026-11-27T23:28:19.642076-05:00",
+      "sha256": "d4b1189defb38f0144ad446eeb5d49ece0f1c71b62c1a998a9fb6dec37ae078f"
+    }
+  },
+  "2016q3": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2016q3.zip",
+      "retrieved_at": "2026-11-27T23:28:21.981568-05:00",
+      "sha256": "4d014b8ee4476887aba067c59bfef967d4b12c905d4b1b3f89e8ff7ff7310156"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2016/QTR3/master.zip",
+      "retrieved_at": "2026-11-27T23:28:23.400076-05:00",
+      "sha256": "de2edc589835aaedec1d5ebe416e908b5c1f4d51a1d5bffd93d8e534eeb48c7d"
+    }
+  },
+  "2016q4": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2016q4.zip",
+      "retrieved_at": "2026-11-27T23:28:26.328649-05:00",
+      "sha256": "b8a9550c386ea95eefcc95fc3b3c19f2b1428c0a7f46d5d547a671c3f9284e26"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2016/QTR4/master.zip",
+      "retrieved_at": "2026-11-27T23:28:28.073640-05:00",
+      "sha256": "71bb61700db5a617f2f7668097715384008c80d90eb7aeabb8fc19ff470d5982"
+    }
+  },
+  "2017q1": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2017q1.zip",
+      "retrieved_at": "2026-11-25T14:21:33.881470-05:00",
+      "sha256": "ffb6989983c4c9f87e2f39166b20e4a21f024f0fe1adccc199e08da5fc94a915"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2017/QTR1/master.zip",
+      "retrieved_at": "2026-11-25T14:25:44.477725-05:00",
+      "sha256": "36570640d665f4cad33328a1a33a66b66df913c7733e774b4e6526aafc6a0562"
+    }
+  },
+  "2017q2": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2017q2.zip",
+      "retrieved_at": "2026-11-25T14:24:15.778078-05:00",
+      "sha256": "63a590d7deaac8f82d22f08cb2ada46f199341ecc7e7a8a0a7d6a181cec1d53b"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2017/QTR2/master.zip",
+      "retrieved_at": "2026-11-25T14:25:45.506260-05:00",
+      "sha256": "7ed6a1a4311e0bde92cae00614d142aa3ec97f5395799b4c9b245ab049f3c5bd"
+    }
+  },
+  "2017q3": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2017q3.zip",
+      "retrieved_at": "2026-11-25T14:24:23.185803-05:00",
+      "sha256": "5aa58d799c4fb3f5f98974eb713696d1aebe747a01a794e7ac58517631b5735d"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2017/QTR3/master.zip",
+      "retrieved_at": "2026-11-25T14:25:49.318467-05:00",
+      "sha256": "91c866668fd6bd26542d5af168f1518ae3a074aa8058ad817404b61acedcca8c"
+    }
+  },
+  "2017q4": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2017q4.zip",
+      "retrieved_at": "2026-11-25T14:24:25.818456-05:00",
+      "sha256": "be03bfd71f356a7f53d82a40ee907bb51aec4f61d6ce97f059f2df785bc37658"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2017/QTR4/master.zip",
+      "retrieved_at": "2026-11-25T14:25:50.758131-05:00",
+      "sha256": "07a4f50fbfeea8c4d88f5c10bc9ab54d7cdd63f8deab4dfc470c59c901d38310"
+    }
+  },
+  "2018q1": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q1.zip",
+      "retrieved_at": "2026-11-25T14:24:29.114156-05:00",
+      "sha256": "f7f0083d28779ff373cd097ded88d5408eae9cc178f89014ca3ed8b24dc84185"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2018/QTR1/master.zip",
+      "retrieved_at": "2026-11-25T14:25:51.709919-05:00",
+      "sha256": "8770b3f5abb3a3096aaf41d1ddb9d3cbfff420520023544c21755fea4e103b23"
+    }
+  },
+  "2018q2": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q2.zip",
+      "retrieved_at": "2026-11-25T14:24:37.333475-05:00",
+      "sha256": "99daaf8af1fb1ba94b100613536d9dbee5e9a356f0736190963a3a68af623d54"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2018/QTR2/master.zip",
+      "retrieved_at": "2026-11-25T14:25:54.601730-05:00",
+      "sha256": "f55f78d23b0bb49f20fb2facb6e7b5c4c42f7c08fa70606e2890f49951c9ef99"
+    }
+  },
+  "2018q3": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q3.zip",
+      "retrieved_at": "2026-11-25T14:24:40.251366-05:00",
+      "sha256": "30030056223c456d5cb7a42722ffa990345fda12deb5cfff723b1ae47dc9bf8d"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2018/QTR3/master.zip",
+      "retrieved_at": "2026-11-25T14:25:55.197102-05:00",
+      "sha256": "2922a0ff11b925eafd4ba725376c17e52a94bcd83d13c968f15573a3e98ce20e"
+    }
+  },
+  "2018q4": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q4.zip",
+      "retrieved_at": "2026-11-27T23:28:30.606120-05:00",
+      "sha256": "ecc103d0979dacdf6cfcc7f0b2273f7b6046c41a3aa7f2e2aacfb8ccd45bc122"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2018/QTR4/master.zip",
+      "retrieved_at": "2026-11-27T23:28:31.192918-05:00",
+      "sha256": "a21b8de23e5fd47a3588c345dc8e0e48a84bd786ec00e614e4d4cd37334af6b5"
+    }
+  },
+  "2019q1": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q1.zip",
+      "retrieved_at": "2026-11-27T23:27:29.094922-05:00",
+      "sha256": "49f6f0a00b6f1792d22893a3e261f7a329377048eb826079f1a16c7895b76d9d"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2019/QTR1/master.zip",
+      "retrieved_at": "2026-11-27T23:28:31.958276-05:00",
+      "sha256": "cbd9bdbbea59e3522b3720e56cec3bedcf536c0cb5352fd3018fa0d688074723"
+    }
+  },
+  "2019q2": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q2.zip",
+      "retrieved_at": "2026-11-27T23:28:35.685957-05:00",
+      "sha256": "765e42efd43687b4ac4ea59c83213857a52dca0a4bd5c490034bd5bea2b6fac3"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2019/QTR2/master.zip",
+      "retrieved_at": "2026-11-27T23:28:36.395336-05:00",
+      "sha256": "c03e49fad44d64e7658170699712569b05c40b6476c623b3e37d7dd3378fd69d"
+    }
+  },
+  "2019q3": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q3.zip",
+      "retrieved_at": "2026-11-27T23:28:39.297168-05:00",
+      "sha256": "4c57e36f04b54a2b9917537e12974cba68353f765affbf168bd506478780e13e"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2019/QTR3/master.zip",
+      "retrieved_at": "2026-11-27T23:28:40.515611-05:00",
+      "sha256": "bd469c03a642518ee1e65974f10f3e6d17a6fa8e8b30066c4c6fba6e79bc5719"
+    }
+  },
+  "2019q4": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2019q4.zip",
+      "retrieved_at": "2026-11-27T23:28:43.646967-05:00",
+      "sha256": "1f997c123b6d2fe892eeca0a5f12687e718ab5ae031f148b4a5d82f2689daec3"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2019/QTR4/master.zip",
+      "retrieved_at": "2026-11-27T23:28:44.395727-05:00",
+      "sha256": "8d56a5687f5cf71a51f528a0bc1f858c2c10e5848a4b4842efd68a39934d2609"
+    }
+  },
+  "2020q1": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q1.zip",
+      "retrieved_at": "2026-11-27T23:28:47.599876-05:00",
+      "sha256": "48ed9834c66d565c21130d087eae941b25770e2d7cc8351d17652612289fcd67"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2020/QTR1/master.zip",
+      "retrieved_at": "2026-11-27T23:28:48.598948-05:00",
+      "sha256": "79f2b604c29a07c6875b1539ded5356199d5a72c96648bb0d9d65decc4e593e9"
+    }
+  },
+  "2020q2": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q2.zip",
+      "retrieved_at": "2026-11-27T23:28:51.320155-05:00",
+      "sha256": "bd796ea10c88e21205da013f9c3f6a20b2b14d3de94f0075e9f529e0ef9a3543"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2020/QTR2/master.zip",
+      "retrieved_at": "2026-11-27T23:28:53.343365-05:00",
+      "sha256": "56c4c469cb72b1fb4d5ead8d73314ffa8ce2ee4a1cd9d0f6ab23ba513e0ed770"
+    }
+  },
+  "2020q3": {
+    "fsds": {
+      "source": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2020q3.zip",
+      "retrieved_at": "2026-11-27T23:28:56.165519-05:00",
+      "sha256": "6a402070d4b1f12db0d2256533b38705735684ecb58bc12ce53a61dd12abe26e"
+    },
+    "master": {
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2020/QTR3/master.zip",
+      "retrieved_at": "2026-11-27T23:28:56.978071-05:00",
+      "sha256": "09732968d555ccb0a003caea405eda3ff550265302c8587a93de4c7e153c5d79"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 355" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Did adding growth improve on prior CFO?</title>
+  <desc>Paired MAE reduction in percentage points of anchor assets. Positive favors growth + CFO.</desc>
+  <rect x="0" y="0" width="840" height="355" fill="#ffffff" />
+  <text x="28" y="44" fill="#122638" font-size="25" font-weight="bold">Did adding growth improve on prior CFO?</text>
+  <text x="28" y="73" fill="#122638" font-size="15">Paired MAE reduction in percentage points of anchor assets. Positive favors growth + CFO.</text>
+  <rect x="422.49899104057897" y="115" width="1" height="210" fill="#8a9399" />
+  <text x="422.49899104057897" y="102" fill="#122638" font-size="12" text-anchor="middle">0</text>
+  <text x="28" y="137" fill="#122638" font-size="14">2014</text>
+  <text x="153" y="137" fill="#122638" font-size="12">Insufficient matured training data</text>
+  <text x="28" y="171" fill="#122638" font-size="14">2015</text>
+  <text x="153" y="171" fill="#122638" font-size="12">Insufficient matured training data</text>
+  <text x="28" y="205" fill="#122638" font-size="14">2016</text>
+  <rect x="414.31868052682614" y="199" width="8.816356549511966" height="2" fill="#246a70" />
+  <circle cx="418.47669000777324" cy="200" r="4" fill="#173f4b" />
+  <text x="653" y="205" fill="#122638" font-size="13">-2.48 pp  (N=39)</text>
+  <text x="28" y="239" fill="#122638" font-size="14">2017</text>
+  <rect x="406.23333646020876" y="233" width="10.741627258648805" height="2" fill="#246a70" />
+  <circle cx="411.74221392048446" cy="234" r="4" fill="#173f4b" />
+  <text x="653" y="239" fill="#122638" font-size="13">-6.64 pp  (N=30)</text>
+  <text x="28" y="273" fill="#122638" font-size="14">2018</text>
+  <rect x="174.14459885467048" y="267" width="455.6123106740956" height="2" fill="#246a70" />
+  <circle cx="339.25028033197555" cy="268" r="4" fill="#173f4b" />
+  <text x="653" y="273" fill="#122638" font-size="13">-51.37 pp  (N=59)</text>
+  <text x="28" y="307" fill="#122638" font-size="14">2019 validation</text>
+  <rect x="150.2430904712339" y="301" width="97.18989598103155" height="2" fill="#246a70" />
+  <circle cx="201.60815032419828" cy="302" r="4" fill="#173f4b" />
+  <text x="653" y="307" fill="#122638" font-size="13">-136.30 pp  (N=42)</text>
+  <text x="28" y="340" fill="#122638" font-size="12">Bars show 95% issuer-bootstrap intervals. The economic hurdle is +0.50 percentage points.</text>
+</svg>

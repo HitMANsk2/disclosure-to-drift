@@ -1,0 +1,107 @@
+{
+  "0000054381-19-000009": {
+    "source": "https://www.sec.gov/Archives/edgar/data/54381/0000054381-19-000009.txt",
+    "sha256": "2c7bf118dec9f0db7a28dfb04bc86654e6a3fd23ac2d0a727d57ea28758df2b8",
+    "retrieved_at": "2026-11-30T19:30:26.724213+00:00"
+  },
+  "0001144204-19-010592": {
+    "source": "https://www.sec.gov/Archives/edgar/data/894158/0001144204-19-010592.txt",
+    "sha256": "9f609ac731b02291c827d589fdf1f456a72f47fb8018a5c5ec94f14ea83a0bf9",
+    "retrieved_at": "2026-11-30T19:29:56.629425+00:00"
+  },
+  "0001144204-19-014093": {
+    "source": "https://www.sec.gov/Archives/edgar/data/1463972/0001144204-19-014093.txt",
+    "sha256": "ce4145c55c96ef7dfed9642f07f810d12038430ac28fe6f33d5ace3595828852",
+    "retrieved_at": "2026-11-30T19:30:30.393397+00:00"
+  },
+  "0001564590-19-004919": {
+    "source": "https://www.sec.gov/Archives/edgar/data/352915/0001564590-19-004919.txt",
+    "sha256": "4ed6bf98a1a9d7e194953f136bd9d2e32a56128e7d95e96f7c94f926d391c9cd",
+    "retrieved_at": "2026-11-30T19:29:41.012286+00:00"
+  },
+  "0001564590-19-006315": {
+    "source": "https://www.sec.gov/Archives/edgar/data/1178711/0001564590-19-006315.txt",
+    "sha256": "9f7019c1b52310d85106e920fb802f90567316f2022023233f0654be21588110",
+    "retrieved_at": "2026-11-30T19:30:25.021273+00:00"
+  },
+  "201903b": {
+    "source": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201903b.zip",
+    "sha256": "1c48fadb5e56e3e713a717115c0cdd6679cf3bd96a5edc8dc8cb7bc08085931f",
+    "retrieved_at": "2026-11-30T19:30:31.418165+00:00"
+  },
+  "201904a": {
+    "source": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201904a.zip",
+    "sha256": "77805faa9433384596574db69f1bf6115014e9b5c8a84b9bf6d7ed971982ddfd",
+    "retrieved_at": "2026-11-30T19:30:33.198609+00:00"
+  },
+  "201907a": {
+    "source": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails201907a.zip",
+    "sha256": "b7833fdf245777c28eaa62fb12b0320f77c3348941e0dd72e1bfb0fcee6d6514",
+    "retrieved_at": "2026-11-30T19:32:56.794310+00:00"
+  },
+  "blackrock": {
+    "source": "https://www.sec.gov/Archives/edgar/data/1364742/0001086364-19-000034.txt",
+    "sha256": "408b83e1618d058469f2ea693fb0a3ac5ab5dfdacd721c0e16fe20c686db40be",
+    "retrieved_at": "2026-11-30T19:35:53.308362+00:00"
+  },
+  "ibm": {
+    "source": "https://www.sec.gov/Archives/edgar/data/51143/000095014219001515/eh1900893_8k.htm",
+    "sha256": "fcdd803771c03f0d689c6bef42d155753bed54553217c71147dcf467b7b8cd62",
+    "retrieved_at": "2026-11-30T19:30:33.930195+00:00"
+  },
+  "kaman-dividend": {
+    "source": "https://kaman.com/kaman-board-of-directors-declares-dividend-11/",
+    "sha256": "06ff555e065bd7ce969eb99b730baabf9a75ebb96fdbd1ae8dd8d0a9a1b24144",
+    "retrieved_at": "2026-11-30T19:38:18.354524+00:00"
+  },
+  "kaman-proxy": {
+    "source": "https://www.sec.gov/Archives/edgar/data/54381/0000054381-19-000015.txt",
+    "sha256": "756704922e59f87f97fa43d481592c63683a671856b2411e1a42f99270340e1d",
+    "retrieved_at": "2026-11-30T19:32:54.432769+00:00"
+  },
+  "kamn-13g": {
+    "source": "https://www.sec.gov/Archives/edgar/data/54381/0000215457-19-002193.txt",
+    "sha256": "c3f84c7099e519c27602dcc5d6749fdced896f795c883fc228f2724e268c8658",
+    "retrieved_at": "2026-11-30T19:35:56.271485+00:00"
+  },
+  "nyse": {
+    "source": "https://www.sec.gov/Archives/edgar/data/876661/000087666119000723/ruleprovisionnotice.htm",
+    "sha256": "6c2a53dc9b1ac44708aff808506dd9ffa27b3013fd4db219849eda0903736ba7",
+    "retrieved_at": "2026-11-30T19:32:55.971053+00:00"
+  },
+  "prtk-13g": {
+    "source": "https://www.sec.gov/Archives/edgar/data/1178711/0000215457-19-004762.txt",
+    "sha256": "f3a529705b2cfadf19f39fd0863efc1406bf51c3f2497f2cad3c878e25d495ed",
+    "retrieved_at": "2026-11-30T19:35:55.608658+00:00"
+  },
+  "red-hat": {
+    "source": "https://www.sec.gov/Archives/edgar/data/1087423/000095014219001516/eh1900894_8k-rh.htm",
+    "sha256": "97ee03563d4c95b869c72d5f1c11cb984db10581a72db6f8a6a8e9adfc987ac7",
+    "retrieved_at": "2026-11-30T19:32:55.207700+00:00"
+  },
+  "syn-13g": {
+    "source": "https://www.sec.gov/Archives/edgar/data/894158/0000930413-19-000505.txt",
+    "sha256": "53f40379e6c3b4eb91539d940350b18b42a19ddbde8d18253796497af53efc9a",
+    "retrieved_at": "2026-11-30T19:35:54.894322+00:00"
+  },
+  "syn-split": {
+    "source": "https://www.sec.gov/Archives/edgar/data/894158/000114420418041405/tv499924_ex99-1.htm",
+    "sha256": "9300c00ebf28cfe3afd8753f8b12f242aef9eb9a0730518a0b36497a072d8b87",
+    "retrieved_at": "2026-11-30T19:38:16.831010+00:00"
+  },
+  "uhs-13g": {
+    "source": "https://www.sec.gov/Archives/edgar/data/352915/0000215457-19-005693.txt",
+    "sha256": "f97ff4b49ee6f15d3ef3bdcee3b719f0dc6951766e0407ce2f4ab56b929458a6",
+    "retrieved_at": "2026-11-30T19:35:54.171049+00:00"
+  },
+  "vanguard": {
+    "source": "https://www.sec.gov/Archives/edgar/data/102909/0001144204-19-026247.txt",
+    "sha256": "206c04f3cf7f2a6274805d6703991f93ad47f6e052e28713642ea7b90bfb2328",
+    "retrieved_at": "2026-11-30T19:35:52.251857+00:00"
+  },
+  "vuzix-13g": {
+    "source": "https://www.sec.gov/Archives/edgar/data/1463972/0001387131-19-001306.txt",
+    "sha256": "06ed2e0de08b3ae58b33d061fa2e82f227a9e106eb39038903266661a4c15f40",
+    "retrieved_at": "2026-11-30T19:32:57.489633+00:00"
+  }
+}
